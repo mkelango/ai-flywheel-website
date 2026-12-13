@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Link from "next/link";
 import { ANSWERS } from "@/lib/answers";
 import { QuickAnswers } from "@/components/QuickAnswers";
 import { pageMeta } from "@/lib/seo";
@@ -16,7 +17,7 @@ export default function FrameworkPage() {
   return (
     <>
       <PageHero
-        eyebrow="Framework & Research"
+        eyebrow="The Spine · Framework"
         title="The AI Flywheel framework: four stages, DRIVE at the hub, CORE at the rim."
         intro="The AI Flywheel framework runs every programme, every studio and every level. Tools expire. Layers endure."
         crumbs={[{ label: "Home", href: "/" }, { label: "Framework" }]}
@@ -103,6 +104,13 @@ export default function FrameworkPage() {
           ))}
         </div>
         <p className="mt-6 text-sm text-muted">The framework is proposed and not yet externally validated. It is based on, not aligned to, UNESCO and SFIA.</p>
+        <p className="mt-2 text-sm text-muted">
+          The framework is layer 01, the spine of{" "}
+          <Link href="/ecosystem" className="font-medium text-ink underline decoration-line underline-offset-4 hover:decoration-ink">
+            the AI Flywheel Education Ecosystem
+          </Link>
+          .
+        </p>
       </Section>
 
       <QuickAnswers {...ANSWERS["/framework"]} />

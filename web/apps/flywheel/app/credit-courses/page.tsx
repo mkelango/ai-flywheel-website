@@ -7,6 +7,7 @@ import { LevelPill, PageHero } from "@/components/ui";
 import { CardGrid, CtaBand } from "@/components/orgs/blocks";
 import { COURSE_KIT, CREDIT_COURSES } from "@/lib/orgs";
 import { STAGE_META } from "@/lib/programmes";
+import { IndicativeTag } from "@/components/partners/bits";
 
 export const metadata: Metadata = pageMeta("/credit-courses");
 
@@ -16,7 +17,7 @@ export default function CreditCoursesPage() {
       <PageHero
         eyebrow="Credit courses and minors"
         title="AI credit courses your board can adopt."
-        intro="Mapped to Practitioner (C2) and Builder (C3). Syllabus, assessments and teaching kits included."
+        intro="Mapped to Practitioner (C2) and Builder (C3). Syllabus, assessments and teaching kits included. Taught only by faculty certified at C3."
         crumbs={[{ label: "Home", href: "/" }, { label: "Higher Education", href: "/higher-education" }, { label: "Credit courses" }]}
       >
         <Button href="/contact?tag=higher-ed" size="lg">
@@ -45,6 +46,14 @@ export default function CreditCoursesPage() {
 
       <Section id="kit" eyebrow="Included with every course" title="Ready to teach in your next semester." className="border-t border-line">
         <CardGrid items={COURSE_KIT} />
+        <div className="mt-8 flex flex-col gap-3 rounded-[var(--radius-card)] bg-surface-2 p-6 sm:flex-row sm:items-center sm:justify-between md:p-8">
+          <div>
+            <p className="eyebrow">Course licence</p>
+            <p className="mt-2 font-display text-2xl font-semibold text-ink">₹1,200–2,500 per student, per course</p>
+            <p className="mt-1 text-sm text-muted">Excl. GST. Credit value set by your board; NCrF credit mapping in progress.</p>
+          </div>
+          <IndicativeTag className="self-start sm:self-center" />
+        </div>
       </Section>
 
 

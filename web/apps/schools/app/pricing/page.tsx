@@ -1,10 +1,11 @@
 import type { Metadata } from "next";
 import { ArrowRight } from "lucide-react";
-import { Button, Container, SmartLink, StatusTag } from "@flywheel/ui/components/primitives";
+import { Button, Container, SmartLink } from "@flywheel/ui/components/primitives";
 import { Reveal } from "@flywheel/ui/components/interactive";
 import { DemoBand, PageHero, SectionHead } from "@/components/blocks";
 import { PricingEstimator } from "@/components/PricingEstimator";
-import { LAB_TIERS, PROGRAMMES, band } from "@/lib/data";
+import { PriceBook, Tag, WaysToPay } from "@/components/ecosystem";
+import { PROGRAMMES, band } from "@/lib/data";
 import { QuickAnswers, RelatedLinks } from "@/components/seo";
 import { ANSWERS } from "@/lib/answers";
 import { pageMeta } from "@/lib/seo";
@@ -15,16 +16,16 @@ export default function PricingPage() {
   return (
     <>
       <PageHero
-        crumbs={[{ label: "Home", href: "/" }, { label: "Pricing" }]}
-        eyebrow="Pricing per student"
+        crumbs={[{ label: "Home", href: "/" }, { label: "For Schools", href: "/for-schools" }, { label: "Pricing" }]}
+        eyebrow="Pricing and ways to pay"
         title="AI curriculum price per student, per year."
-        intro="One AI curriculum price per student a year, excl. GST, with kits, teacher training, the termly report and events included. Your school is quoted after a demo."
+        intro="Start at ₹2,000–3,000 per student a year for Classes 1–5. Teacher C1 is free and C2 is included. Indicative rupee bands, excl. GST; your school is quoted after a demo."
         updated
         actions={
           <>
             <Button href="#estimate">Estimate your year</Button>
-            <Button href="/partnership" variant="secondary">
-              What’s included
+            <Button href="#pay" variant="secondary">
+              Five ways to pay
             </Button>
           </>
         }
@@ -53,33 +54,28 @@ export default function PricingPage() {
             ))}
           </div>
           <p className="mt-5 flex flex-wrap items-center gap-2 text-sm text-muted">
-            <StatusTag status="Ed 1.1" /> Price bands from Ed 1.1, excl. GST. An estimate, not a quote.
+            <Tag>Indicative</Tag> Curriculum licence per student a year, excl. GST. Kits, teacher certification, the termly report and events included.
           </p>
         </Container>
       </section>
 
-      <section className="bg-surface-2/60 py-16 md:py-24">
-        <Container>
-          <SectionHead eyebrow="Spark Lab · one-time set-up" title="Add a lab when you’re ready." line="Optional. Each tier is quoted per school." />
-          <div className="grid gap-4 md:grid-cols-3">
-            {LAB_TIERS.map((t, i) => (
-              <Reveal key={t.key} delay={i * 0.06} className="card h-full p-6">
-                <p className="font-display text-xl font-semibold text-ink">{t.name}</p>
-                <p className="mt-1 font-display text-2xl font-semibold text-ink">{t.price}</p>
-                <p className="text-sm text-muted">{t.classes}</p>
-                <p className="mt-4 text-ink-2">{t.line}</p>
-              </Reveal>
-            ))}
-          </div>
-          <SmartLink href="/lab" className="mt-8 inline-flex min-h-11 items-center gap-1.5 font-semibold text-ink underline-offset-4 hover:underline">
-            What’s in each lab <ArrowRight className="size-4" aria-hidden />
-          </SmartLink>
+      <section id="price-book" className="scroll-mt-24 bg-surface-2/60 py-16 md:py-24">
+        <Container className="max-w-4xl">
+          <SectionHead eyebrow="Everything, priced" title="Curriculum, teachers, labs and credentials." line="One table, so nothing surprises your finance committee." />
+          <PriceBook />
         </Container>
       </section>
 
-      <section id="estimate" className="scroll-mt-24 py-16 md:py-24">
+      <section id="pay" className="scroll-mt-24 py-16 md:py-24">
         <Container>
-          <SectionHead eyebrow="Estimator" title="Estimate your year." line="Pick your class bands and student numbers. Nothing is sent." />
+          <SectionHead eyebrow="Five ways to pay" title="Pay the way your school budgets." line="A yearly licence, a one-time build, a yearly service fee, or a state or CSR programme." />
+          <WaysToPay />
+        </Container>
+      </section>
+
+      <section id="estimate" className="scroll-mt-24 bg-surface-2/60 py-16 md:py-24">
+        <Container>
+          <SectionHead eyebrow="Estimator" title="Estimate your year." line="Pick your class bands, student numbers and a lab. Nothing is sent." />
           <PricingEstimator />
         </Container>
       </section>
@@ -88,8 +84,9 @@ export default function PricingPage() {
       <RelatedLinks
         links={[
           { href: "/partnership", label: "School Flywheel Partnership" },
+          { href: "/lab", label: "The school lab ladder" },
           { href: "/pilot", label: "AI pilot programme for schools" },
-          { href: "/lab", label: "AI lab for schools in Tamil Nadu" },
+          { href: "/mission/csr", label: "CSR funding for AI education" },
         ]}
       />
       <DemoBand title="Get a quote for your school." line="After a 45-minute demo, on site or online." />

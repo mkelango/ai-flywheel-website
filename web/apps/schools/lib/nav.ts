@@ -38,23 +38,27 @@ export const NAV: NavItem[] = [
       {
         title: "Partner",
         links: [
+          { label: "Ecosystem: everything from one partner", href: "/ecosystem" },
           { label: "School Flywheel Partnership", href: "/partnership" },
           { label: "Pilot one grade band", href: "/pilot" },
-          { label: "Pricing per student", href: "/pricing" },
+          { label: "The Flywheel Compact", href: "/compact" },
+          { label: "Pricing and ways to pay", href: "/pricing" },
           { label: "School Flywheel Check", href: "/check" },
         ],
       },
       {
         title: "Grow",
         links: [
-          { label: "Spark Lab: Starter, Standard, Advanced", href: "/lab" },
+          { label: "Lab ladder: Spark and Builders", href: "/lab" },
+          { label: "School Manager", desc: "Coming 2027", href: "/school-manager" },
+          { label: "Find a partner", href: "/partners" },
           { label: "AI Flywheel School mark", href: "/mark" },
           { label: "School stories", href: "/stories" },
           { label: "Book a demo", href: "/demo" },
         ],
       },
     ],
-    featured: { eyebrow: "15 minutes", title: "School Flywheel Check", text: "Six questions for leaders. An instant report with your next step.", href: "/check", cta: "Take the check" },
+    featured: { eyebrow: "15 minutes, free", title: "School Flywheel Check", text: "Step one of six. A score for each stage and your next step.", href: "/check", cta: "Take the check" },
   },
   {
     label: "Teachers",
@@ -63,7 +67,8 @@ export const NAV: NavItem[] = [
       {
         title: "Learn",
         links: [
-          { label: "Teacher Flywheel: C1, C2, C3", href: "/teachers/flywheel" },
+          { label: "Flywheel Certified Educator: C1–C3", href: "/teachers/flywheel" },
+          { label: "Flywheel Master Trainer", href: "/teachers/master-trainer" },
           { label: "Workshops calendar", href: "/teachers/workshops" },
           { label: "Become a Knowledge Partner", href: "/teachers/community" },
         ],
@@ -78,7 +83,7 @@ export const NAV: NavItem[] = [
         ],
       },
     ],
-    featured: { eyebrow: "Free with a partnership", title: "Start Teacher C1", text: "Self-paced, in Tamil or English. No AI expertise needed.", href: "/teachers/flywheel", cta: "See the levels" },
+    featured: { eyebrow: "Free for every teacher", title: "Start Teacher C1", text: "Self-paced, in Tamil or English. C2 is included in any partnership.", href: "/teachers/flywheel", cta: "See the levels" },
   },
   {
     label: "Parents",
@@ -102,7 +107,7 @@ export const NAV: NavItem[] = [
         ],
       },
     ],
-    featured: { eyebrow: "Six lines", title: "Our safety promise", text: "No AI accounts for Classes 3–5. No tracking. Data stays in India.", href: "/parents/safety", cta: "Read the promise" },
+    featured: { eyebrow: "Six lines", title: "Our safety promise", text: "No AI accounts for Classes 1–5. No tracking. Data stays in India.", href: "/parents/safety", cta: "Read the promise" },
   },
   {
     label: "AI Flywheel Kids",
@@ -138,6 +143,7 @@ export const NAV: NavItem[] = [
         links: [
           { label: "Mission schools", href: "/mission/schools" },
           { label: "Districts and progress", href: "/mission/progress" },
+          { label: "The state ladder", href: "/mission#ladder" },
           { label: "Tamil, offline-first delivery", href: "/mission/schools" },
         ],
       },
@@ -167,9 +173,12 @@ export const FOOTER: FooterColumn[] = [
   {
     title: "For schools",
     links: [
+      { label: "Ecosystem", href: "/ecosystem" },
       { label: "Partnership", href: "/partnership" },
-      { label: "Pricing per student", href: "/pricing" },
-      { label: "Spark Lab", href: "/lab" },
+      { label: "Pricing", href: "/pricing" },
+      { label: "Lab ladder", href: "/lab" },
+      { label: "The Compact", href: "/compact" },
+      { label: "Find a partner", href: "/partners" },
       { label: "School Flywheel Check", href: "/check" },
       { label: "Book a demo", href: "/demo" },
       { label: "Trust centre", href: "/trust" },
@@ -179,7 +188,8 @@ export const FOOTER: FooterColumn[] = [
   {
     title: "Teachers",
     links: [
-      { label: "Teacher Flywheel", href: "/teachers" },
+      { label: "Flywheel Certified Educator", href: "/teachers/flywheel" },
+      { label: "Master Trainer", href: "/teachers/master-trainer" },
       { label: "Lesson kits", href: "/teachers/kits" },
       { label: "Knowledge Partner", href: siteHref("flywheel", "/partners/knowledge") },
     ],

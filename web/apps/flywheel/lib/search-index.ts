@@ -8,6 +8,7 @@ import { LABS, INDUSTRIES } from "./orgs";
 import { TRUST_PAGES } from "./company";
 import { TOPICS, INSIGHT_ARTICLES, GLOSSARY } from "./research";
 import { GOV_OFFERS } from "./government";
+import { ECO_PAGES, PARTNER_ROUTES } from "./ecosystem";
 
 export type SearchEntry = { title: string; path: string; description: string; section: string };
 
@@ -21,7 +22,7 @@ const STATIC: SearchEntry[] = [
   {title: "AI Flywheel for Business", path: "/business", description: "Find where your people stand in each AI stage, move them up one level at a time, and ship a real use case while they learn.", section: "Business"},
   {title: "Platform and toolkit", path: "/business/platform", description: "Diagnostic history, 28 digital tools, the Agent Operating Model builder, the CORE governance suite and a maturity benchmark. Sold inside the licence, priced in rupees.", section: "Business"},
   {title: "Startups and MSMEs", path: "/business/startups", description: "Founder's Check: a 60-minute review plus a 90-day plan. Then a founder cohort, or an MSME robotics pilot with the Robotic Lab.", section: "Business"},
-  {title: "Campus Labs", path: "/campus-labs", description: "Four Campus Labs, each running its studio: Agentic, Model, Generative and Robotic. Compare what each runs, who it suits and the level students reach. Set-up quoted per campus.", section: "Higher education"},
+  {title: "Campus Labs", path: "/campus-labs", description: "Four Campus Studio Labs, each running its studio: Agentic, Model, Generative and Robotic. Compare what each runs and the level students reach. Indicative build and Lab-as-a-Service bands.", section: "Higher education"},
   {title: "Campus Partnership", path: "/campus-partnership", description: "One annual MoU for courses, faculty, labs, challenges and reporting. Three tiers: Associate, Partner and Centre of Excellence.", section: "Higher education"},
   {title: "Careers", path: "/careers", description: "Work at AI Flywheel. No open roles are listed right now; trainers can apply as Knowledge Partners.", section: "About"},
   {title: "Case studies", path: "/case-studies", description: "Every case study carries a status label: Real, Pilot or Illustrative scenario. We publish what we can prove.", section: "Business"},
@@ -47,8 +48,8 @@ const STATIC: SearchEntry[] = [
   {title: "Mission 2047", path: "/mission-2047", description: "AI Flywheel's purpose: by India's hundredth year of independence, count people who can build with AI, by level and stage, in every district.", section: "About"},
   {title: "Newsroom", path: "/news", description: "AI Flywheel news and press contact. No press releases yet.", section: "About"},
   {title: "Home", path: "/", description: "Learn it. Build it. Prove it. Practical AI programmes certified on what you can build.", section: "Home"},
-  {title: "Knowledge Partners", path: "/partners/knowledge", description: "Teach AI Flywheel programmes as a Knowledge Partner: Leader (C4) or above plus train-the-trainer, with a 15 to 25% revenue share (Ed 1.1).", section: "About"},
-  {title: "Partner campuses", path: "/partners", description: "Campuses that partner with AI Flywheel. Partner logos appear only with written permission.", section: "Higher education"},
+  {title: "Knowledge Partners", path: "/partners/knowledge", description: "Teach AI Flywheel programmes as a Knowledge Partner: Leader (C4) or above plus train-the-trainer, with a revenue share set in your agreement.", section: "About"},
+  {title: "Find a partner", path: "/partners", description: "Find a Flywheel partner near you, and the campuses that partner with AI Flywheel. Partner logos appear only with written permission.", section: "Partners"},
   {title: "Your portfolio", path: "/portfolio", description: "Your AI Flywheel portfolio: the artefacts you build at each level and stage, your level per stage, and a public verify page employers can check.", section: "Learn"},
   {title: "Pricing", path: "/pricing", description: "Rupee price bands for every AI Flywheel programme, excluding GST. EMI, GST invoices, an employer sponsorship letter, and workforce licences for organisations.", section: "Learn"},
   {title: "For Professionals", path: "/professionals", description: "Seven AI career tracks, from a free C1 course to a 12-week cohort. Your next level in AI, proven on real work.", section: "Learn"},
@@ -58,7 +59,7 @@ const STATIC: SearchEntry[] = [
   {title: "For students", path: "/students", description: "Start free, build a portfolio, choose a track. Student pricing, campus chapters and inter-college challenges.", section: "Learn"},
   {title: "The Inevitable Summit", path: "/summit", description: "The Inevitable Summit, week of 8 February 2027: Agentic Studio early access opens and the inter-college challenge finals are held. Programme to be announced.", section: "About"},
   {title: "Terms of use", path: "/terms", description: "Terms of use for aiflywheel.in, a brand of Inevitra Advisory: prices, payments, credentials, your work and acceptable use.", section: "About"},
-  {title: "Trust centre", path: "/trust", description: "Privacy (DPDP and GDPR), responsible AI, security and data sovereignty at AI Flywheel, in one place.", section: "Trust"},
+  {title: "Trust centre", path: "/trust", description: "Published trust commitments: student data in India, never used to train models, no student accounts below Class 6, verifiable consent. Privacy, responsible AI, security and sovereignty.", section: "Trust"},
   {title: "Verify a credential", path: "/verify", description: "Check an AI Flywheel credential by its ID. Open Badges 3.0.", section: "Learn"},
 ];
 
@@ -81,6 +82,9 @@ export const SEARCH_INDEX: SearchEntry[] = [
   ...INSIGHT_ARTICLES.map((a) => ({ title: a.title, path: `/insights/${a.slug}`, description: a.dek, section: "Insights" })),
   ...GLOSSARY.map((g) => ({ title: g.term, path: `/glossary/${g.slug}`, description: g.short, section: "Glossary" })),
   ...TRUST_PAGES.map((t) => ({ title: t.label, path: `/trust/${t.slug}`, description: t.description, section: "Trust" })),
+  ...ECO_PAGES.map((p) => ({ title: p.title, path: p.href, description: p.description, section: "Ecosystem" })),
+  // /partners already has a STATIC entry; skip it here so search shows it once.
+  ...PARTNER_ROUTES.filter((p) => !STATIC.some((s) => s.path === p.href)).map((p) => ({ title: p.title, path: p.href, description: p.description, section: "Partners" })),
 ];
 
 /** Website Strategy 2.0 routing rule: school-intent searches get a "Looking for schools?" card. */

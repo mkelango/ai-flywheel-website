@@ -110,7 +110,7 @@ export default function AboutPage() {
               <StatusTag status="Ed 1.1" />
             </div>
             <h2 className="mt-3 font-display text-2xl font-semibold text-ink">Knowledge Partners</h2>
-            <p className="mt-2 text-muted">Leader (C4) or above, plus train-the-trainer. A 15 to 25% revenue share.</p>
+            <p className="mt-2 text-muted">Leader (C4) or above, plus train-the-trainer, with a revenue share set in your agreement.</p>
             <Button href="/contact?tag=professionals" variant="secondary" size="sm" className="mt-5">
               Apply to partner
             </Button>

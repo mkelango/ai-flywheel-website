@@ -52,6 +52,16 @@ Key facts: four AI stages (Foundation, Generative, Agentic, Physical); the DRIVE
 - [Government](https://aiflywheel.in/government): civil service programme, Chief AI Officer programme, use-case clinic, Economy Program, GeM and MoU routes.
 - [Higher education](https://aiflywheel.in/higher-education): credit courses, faculty development, four Campus Labs and challenges under one annual MoU.
 
+## Ecosystem
+
+- [The AI Flywheel Education Ecosystem](https://aiflywheel.in/ecosystem): everything an institution needs to teach AI, from one partner. Twelve layers in four planes: The Spine, The Machine, The People, Trust & Trade. One MoU, one accountable partner, one invoice. Status per layer, as of December 2026.
+- [Flywheel Edge and kits](https://aiflywheel.in/ecosystem/machines): an offline-first classroom appliance (Edge S, B, C) and KNOW, MAKE, DO and MOVE kits; indicative prices excl. GST; Edge v1 reference design Apr–Jun 2027.
+- [Labs](https://aiflywheel.in/ecosystem/labs): Spark Lab, Builders Lab, four Campus Studio Labs, Centre of Excellence, Mobile Flywheel Van; indicative build and Lab-as-a-Service bands.
+- [School & Campus Manager](https://aiflywheel.in/ecosystem/manager): rosters, teacher-owned accounts, consent ledger, per-class token budgets; coming Jul–Sep 2027.
+- [Educators](https://aiflywheel.in/ecosystem/educators), [Inclusion](https://aiflywheel.in/ecosystem/inclusion), [Community and careers](https://aiflywheel.in/ecosystem/community).
+- [Funding and Lab-as-a-Service](https://aiflywheel.in/ecosystem/funding), [The Flywheel Compact](https://aiflywheel.in/ecosystem/compact), [Measurement](https://aiflywheel.in/ecosystem/measurement), [Trust commitments](https://aiflywheel.in/trust#commitments).
+- [Partner programme](https://aiflywheel.in/partner-program): five partner types, three tiers; launches February 2027. [For employers](https://aiflywheel.in/employers).
+
 ## Framework and reference
 
 - [The AI Flywheel framework](https://aiflywheel.in/framework): four stages, DRIVE, CORE and five levels.

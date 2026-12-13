@@ -3,6 +3,7 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { ArrowRight } from "lucide-react";
 import { Button } from "@flywheel/ui/components/primitives";
+import { siteHref } from "@flywheel/ui/sites";
 import { PageHero } from "@/components/ui";
 import { GOV_OFFERS, getGovOffer } from "@/lib/government";
 import { pageMeta } from "@/lib/seo";
@@ -58,7 +59,14 @@ export default async function GovOfferPage({ params }: { params: Promise<{ offer
               ))}
             </dl>
           </div>
-          <p className="mt-4 text-sm text-muted">Non-partisan: we name programmes and departments, never people or parties.</p>
+          <p className="mt-4 text-sm text-muted">
+            Non-partisan: we name programmes and departments, never people or parties. Delivery is capped to certified Master Trainer capacity.{" "}
+            {o.slug === "economy-program" && (
+              <a href={siteHref("schools", "/mission")} className="font-medium text-ink underline underline-offset-4">
+                Schools for state missions ↗
+              </a>
+            )}
+          </p>
         </div>
       </section>
 

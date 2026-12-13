@@ -77,19 +77,13 @@ export const SCHOOL_CALENDAR = [
 
 export const INCLUDED = [
   { icon: "book", title: "Curriculum and lesson kits", line: "For every class band, Classes 1–12, in Tamil and English." },
-  { icon: "cap", title: "Teacher Flywheel", line: "Aware (C1) free for every teacher. Training to Practitioner (C2)." },
-  { icon: "report", title: "A termly school report", line: "By class band, level and stage. No marks for Classes 1–2." },
-  { icon: "trophy", title: "Flywheel Day and the Challenge", line: "One day at your school, one inter-school event." },
-  { icon: "heart", title: "A parent pack", line: "What each class learns, plus one parent session a year." },
-  { icon: "lab", title: "Optional Spark Lab", line: "Starter, Standard or Advanced. Quoted separately." },
+  { icon: "cap", title: "Flywheel Certified Educator", line: "C1 free for every teacher, C2 included, a lead teacher to C3." },
+  { icon: "report", title: "A termly school report", line: "By class, level and stage. No marks for Classes 1–2." },
+  { icon: "trophy", title: "Flywheel Day and the Challenge", line: "One day at your school; Classes 6–12 compete between schools." },
+  { icon: "heart", title: "Safety, consent and a parent pack", line: "Consent first, a trust centre, and one parent session a year." },
+  { icon: "lab", title: "Spark Lab, then Builders Lab", line: "Build, or Lab-as-a-Service over 3–5 years. Quoted separately." },
 ] as const;
 
-/** Illustrative termly report rows: class band × level × stage. */
-export const SAMPLE_REPORT = [
-  { band: "Classes 3–5", level: "—", stages: [3, 3, 2, 2] },
-  { band: "Classes 6–8", level: "C1 · 64%", stages: [3, 2, 2, 1] },
-  { band: "Classes 9–12", level: "C2 · 22%", stages: [2, 3, 1, 1] },
-];
 
 export const MARK_STEPS = [
   { title: "Run the programme", line: "Meet the criteria for a level during the school year." },
@@ -99,10 +93,10 @@ export const MARK_STEPS = [
 
 export const PILOT_GETS = [
   "One class band, for one term",
-  "One teacher trained to Aware (C1) before you start",
+  "The pilot teacher trained to Aware (C1) before you start; C1 free for every teacher",
   "The lesson kits and assessment guide for that term",
   "One period a week, fitted to your timetable",
-  "An end-of-term report by class and stage",
+  "An end-of-term report by class, level and stage",
   "A review meeting to decide what comes next",
 ];
 
@@ -120,15 +114,21 @@ export const STORY_LABELS = [
 
 /* ---------- Teacher topics ---------- */
 
-export const TEACHER_TOPICS = ["flywheel", "kits", "workshops", "community"] as const;
+export const TEACHER_TOPICS = ["flywheel", "master-trainer", "kits", "workshops", "community"] as const;
 export type TeacherTopic = (typeof TEACHER_TOPICS)[number];
 
 export const TEACHER_TOPIC_META: Record<TeacherTopic, { label: string; title: string; intro: string; description: string }> = {
   flywheel: {
-    label: "Teacher Flywheel",
-    title: "AI teacher certification in three levels. Start at Aware.",
-    intro: "Teacher Flywheel is an AI teacher certification in three levels, each earned with real work and assessed without AI, in Tamil or English.",
-    description: "Teacher Flywheel levels: Aware (C1), Practitioner (C2) and Builder (C3). C1 is free for every teacher in a partner school.",
+    label: "Flywheel Certified Educator",
+    title: "Flywheel Certified Educator: C1 free for every teacher.",
+    intro: "Teacher Flywheel certifies teachers at three levels, each earned with real work and one check without AI, in Tamil or English. C1 is free, C2 is included in any partnership, C3 is the licence to teach the Builders Club.",
+    description: "Flywheel Certified Educator: C1 Aware free for every teacher, C2 Practitioner included in any partnership, C3 Builder for lead teachers of Classes 9–12.",
+  },
+  "master-trainer": {
+    label: "Master Trainer",
+    title: "Flywheel Master Trainer: train the teachers who teach AI.",
+    intro: "Master Trainers certify other teachers to C2, in their own school, cluster or state institute. Lab technicians get their own certification too.",
+    description: "Flywheel Master Trainer (train-the-trainer) and lab technician certification, for lead teachers, teacher-training institutes and lab staff.",
   },
   kits: {
     label: "Lesson kits",
@@ -151,9 +151,14 @@ export const TEACHER_TOPIC_META: Record<TeacherTopic, { label: string; title: st
 };
 
 export const TEACHER_LEVELS = [
-  { code: "C1", name: "Aware", how: "Self-paced, in Tamil or English.", proof: "A scenario quiz, taken without AI.", cost: "Free for every teacher in a partner school.", tint: "#DCEBFB" },
-  { code: "C2", name: "Practitioner", how: "Uses AI in lesson planning, safely.", proof: "A logged use, plus the same task done unaided.", cost: "Included for partnership teachers.", tint: "#FFE39A" },
-  { code: "C3", name: "Builder", how: "Redesigns one unit, teaches it, reviews it.", proof: "The unit, taught and reviewed with a mentor.", cost: "For lead teachers and club leads.", tint: "#D3EEEC" },
+  { code: "C1", name: "Aware", how: "Self-paced, in Tamil or English.", proof: "A scenario quiz, taken without AI.", cost: "Free for every teacher.", tint: "#DCEBFB" },
+  { code: "C2", name: "Practitioner", how: "Uses AI in lesson planning, safely. Taught on site by a partner trainer.", proof: "A logged use, plus the same task done unaided.", cost: "Included in any partnership.", tint: "#FFE39A" },
+  { code: "C3", name: "Builder", how: "Lead teacher. The licence to teach the Builders Club, Classes 9–12.", proof: "One unit through the gates, then an oral defence. Taught by a Master Trainer.", cost: "₹18,000–30,000 per teacher (Indicative).", tint: "#D3EEEC" },
+];
+
+export const MASTER_TRAINER = [
+  { title: "Flywheel Master Trainer", who: "Lead teachers at C3, and staff of teacher-training institutes", line: "Train and coach other teachers to C2. One Master Trainer can certify about forty teachers a year." },
+  { title: "Lab technician certification", who: "Lab staff and IT coordinators", line: "Set up the Edge and kits, run the safety checks and keep the asset register." },
 ];
 
 export const KIT_CONTENTS = ["Slides for the class screen", "Printable worksheets", "A check without AI", "A marking guide by level and stage"];

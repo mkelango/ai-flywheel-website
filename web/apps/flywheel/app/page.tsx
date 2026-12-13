@@ -12,6 +12,7 @@ import { ProgrammeCard } from "@/components/ProgrammeCard";
 import { LevelLadder } from "@/components/LevelLadder";
 import { BookCover, GateLogCard, JsonLd, LayerBar } from "@/components/ui";
 import { stageSlug } from "@/lib/learn";
+import { LAYERS, PLANES } from "@/lib/ecosystem";
 import { faqJsonLd, pageMeta } from "@/lib/seo";
 import { FaqList } from "@/components/QuickAnswers";
 import { CardThumb, FloatEyebrow, HeroPhoto, SectionPhoto, type PhotoKey } from "@/components/photos";
@@ -287,6 +288,31 @@ export default function Home() {
             href="/business"
           />
           <OrgPanel eyebrow="Colleges and universities" title="Credit courses, faculty programmes and labs, under one MoU." cta="Campus Partnership" href="/higher-education" />
+        </div>
+      </section>
+
+      {/* 09b Ecosystem band: one compact strip, four planes */}
+      <section aria-labelledby="eco-band-h" className="border-t border-line py-14 md:py-16">
+        <div className="container-site grid gap-8 lg:grid-cols-12 lg:items-center">
+          <div className="lg:col-span-4">
+            <p className="eyebrow mb-3">The AI Flywheel Education Ecosystem</p>
+            <h2 id="eco-band-h" className="font-display text-3xl font-semibold leading-[1.1] text-ink md:text-4xl">
+              One MoU. Everything in the box.
+            </h2>
+            <p className="mt-3 text-muted">Curriculum, machines, certified teachers and finance, from one accountable partner.</p>
+            <Link href="/ecosystem" className="mt-4 inline-flex min-h-11 items-center gap-1.5 font-medium text-ink hover:text-primary-hover">
+              See the 12 layers <ArrowRight className="size-4" aria-hidden />
+            </Link>
+          </div>
+          <ul className="grid grid-cols-2 gap-3 lg:col-span-8 lg:grid-cols-4">
+            {PLANES.map((p) => (
+              <li key={p.key} className="card p-4 md:p-5">
+                <p className="font-mono text-[0.65rem] uppercase tracking-widest text-muted">Plane {p.letter}</p>
+                <p className="mt-1 font-display text-lg font-semibold leading-snug text-ink">{p.name}</p>
+                <p className="mt-2 text-xs text-muted">{LAYERS.filter((l) => l.plane === p.key).map((l) => l.name).join(" · ")}</p>
+              </li>
+            ))}
+          </ul>
         </div>
       </section>
 

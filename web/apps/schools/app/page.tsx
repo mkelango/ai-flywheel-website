@@ -150,10 +150,10 @@ export default function Home() {
       <section className="bg-surface-2/60 py-16 md:py-24">
         <Container className="grid items-center gap-12 lg:grid-cols-[1fr_1fr]">
           <div>
-            <SectionHead eyebrow="Spark Lab" title="A lab that grows with your school." line="Starter, Standard and Advanced, from about ₹1 lakh. Ed 1.1 bands; quoted per school." className="!mb-8" />
-            <div className="grid gap-3 sm:grid-cols-3">
+            <SectionHead eyebrow="The lab ladder" title="A lab that grows with your school." line="Spark Lab for Classes 1–8, then Builders Lab for 9–12. Build it, or pay a yearly service fee. Indicative; quoted per school." className="!mb-8" />
+            <div className="grid gap-3 sm:grid-cols-2">
               {LAB_TIERS.map((t) => (
-                <SmartLink key={t.key} href="/lab" className="card card-hover p-5">
+                <SmartLink key={t.key} href={`/lab/${t.key}`} className="card card-hover p-5">
                   <span className="block font-display text-lg font-semibold text-ink">{t.name}</span>
                   <span className="mt-1 block text-ink-2">{t.price}</span>
                   <span className="mt-1 block text-sm text-muted">{t.classes}</span>

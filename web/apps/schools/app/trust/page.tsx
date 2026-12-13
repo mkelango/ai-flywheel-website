@@ -1,7 +1,8 @@
 import type { Metadata } from "next";
 import { ArrowRight, FileText, Scale, ListChecks, UserCheck, Siren, ShieldCheck } from "lucide-react";
 import { Container, SmartLink } from "@flywheel/ui/components/primitives";
-import { PageHero, SafetyPromise } from "@/components/blocks";
+import { PageHero, SafetyPromise, SectionHead } from "@/components/blocks";
+import { TrustTable } from "@/components/ecosystem";
 import { QuickAnswers, RelatedLinks } from "@/components/seo";
 import { ANSWERS } from "@/lib/answers";
 import { pageMeta } from "@/lib/seo";
@@ -48,6 +49,12 @@ export default function TrustPage() {
             <p className="font-semibold text-ink">How this site keeps the promise</p>
             <p className="mt-1">No analytics, cookies or third-party scripts. Forms ask for adult details only. Every page that shows children’s work passes a privacy check before it is published.</p>
           </div>
+        </Container>
+      </section>
+      <section id="commitments" className="scroll-mt-24 bg-surface-2/60 py-16 md:py-24">
+        <Container className="max-w-4xl">
+          <SectionHead eyebrow="Published trust commitments" title="Ten commitments, in one table." line="For every class, Class 1 to Class 12, in every partner school, whoever installs the lab." />
+          <TrustTable />
         </Container>
       </section>
       <SafetyPromise />

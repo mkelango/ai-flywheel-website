@@ -5,8 +5,8 @@ import Link from "next/link";
 import { AnimatePresence, motion, useReducedMotion } from "motion/react";
 import { ArrowRight, Clock, ShieldCheck } from "lucide-react";
 import { Tabs, tabIds } from "@flywheel/ui/components/interactive";
-import { StatusTag } from "@flywheel/ui/components/primitives";
 import { PROGRAMMES, STAGE_META, band, type Programme } from "@/lib/data";
+import { Tag } from "@/components/Tag";
 
 /** The right step for every age: four programmes as tabs, each showing its four stages. */
 export function ClassJourney() {
@@ -63,7 +63,7 @@ export function ClassJourney() {
             </ul>
             <div className="mt-auto flex flex-wrap items-center justify-between gap-3 pt-8">
               <span className="text-sm text-ink-2">
-                <span className="font-semibold text-ink">{band(p.price)}</span> per student a year <StatusTag status="Ed 1.1" />
+                <span className="font-semibold text-ink">{band(p.price)}</span> per student a year <Tag>Indicative</Tag>
               </span>
               <Link href={`/programmes/${p.slug}`} className="inline-flex min-h-11 items-center gap-1.5 font-semibold text-ink underline-offset-4 hover:underline">
                 See {p.short} <ArrowRight className="size-4" aria-hidden />

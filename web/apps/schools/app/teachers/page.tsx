@@ -6,17 +6,13 @@ import { siteHref } from "@flywheel/ui/sites";
 import { DemoBand, PageHero, SectionHead } from "@/components/blocks";
 import { FloatEyebrow, HeroPhoto } from "@/components/photos";
 import { PROGRAMMES } from "@/lib/data";
+import { EDUCATOR_LADDER as LEVELS, LAB_RULE, MIN_DOSE } from "@/lib/ecosystem";
 import { QuickAnswers, RelatedLinks } from "@/components/seo";
 import { ANSWERS } from "@/lib/answers";
 import { pageMeta } from "@/lib/seo";
 
 export const metadata: Metadata = pageMeta("/teachers");
 
-const LEVELS = [
-  { code: "C1", name: "Aware", line: "Self-paced, in Tamil or English.", proof: "Free for every teacher in a partner school.", tint: "#DCEBFB" },
-  { code: "C2", name: "Practitioner", line: "Uses AI in lesson planning, safely.", proof: "A logged use, plus the same task done unaided.", tint: "#FFE39A" },
-  { code: "C3", name: "Builder", line: "Redesigns one unit, teaches it, reviews it.", proof: "The unit, taught and reviewed with a mentor.", tint: "#D3EEEC" },
-];
 
 const WORKSHOPS = [
   { when: "April–May", what: "Teacher training window", note: "C1 and C2 cohorts before the June term" },
@@ -30,9 +26,9 @@ export default function TeachersPage() {
     <>
       <PageHero
         crumbs={[{ label: "Home", href: "/" }, { label: "Teachers" }]}
-        eyebrow="Teacher Flywheel"
+        eyebrow="Teacher Flywheel · Flywheel Certified Educator"
         title="AI training for teachers: your teachers lead, we back them."
-        intro="Teacher Flywheel is AI training for teachers in three levels, Aware (C1) to Builder (C3), with C1 free in partner schools. No teacher needs to be an AI expert on day one."
+        intro="Flywheel Certified Educator is AI training for teachers in three levels. C1 is free for every teacher, C2 is included in any partnership, and C3 is the lead teacher’s licence to teach the Builders Club."
         actions={
           <>
             <Button href="#levels">Start Teacher C1</Button>
@@ -45,7 +41,7 @@ export default function TeachersPage() {
           <HeroPhoto
             photo="trainingRoom"
             alt="Adults at a training session facing a presenter and screen, the workshop format of our AI training for teachers"
-            chip="C1 free in partner schools"
+            chip="C1 free for every teacher"
             card={
               <>
                 <FloatEyebrow>Three levels</FloatEyebrow>
@@ -67,9 +63,9 @@ export default function TeachersPage() {
 
       <section id="levels" className="scroll-mt-24 pb-16 md:pb-24">
         <Container>
-          <SectionHead eyebrow="Three levels" title="Aware, Practitioner, Builder." line="The same level words learners use, from C1 to C3." />
+          <SectionHead eyebrow="Flywheel Certified Educator" title="Aware, Practitioner, Builder." line={MIN_DOSE} />
           <SmartLink href="/teachers/flywheel" className="-mt-6 mb-8 inline-flex min-h-11 items-center gap-1.5 font-semibold text-ink underline-offset-4 hover:underline">
-            How AI teacher certification works <ArrowRight className="size-4" aria-hidden />
+            How Flywheel Certified Educator works <ArrowRight className="size-4" aria-hidden />
           </SmartLink>
           <ol className="grid gap-4 md:grid-cols-3">
             {LEVELS.map((l, i) => (
@@ -79,12 +75,23 @@ export default function TeachersPage() {
                   <p className="font-mono text-sm text-ink-2">{l.code}</p>
                 </div>
                 <div className="p-6">
-                  <p className="text-lg text-ink">{l.line}</p>
-                  <p className="mt-3 text-muted">{l.proof}</p>
+                  <p className="font-display text-lg font-semibold text-ink">{l.cost}</p>
+                  <p className="text-sm text-muted">{l.who}</p>
+                  <p className="mt-3 text-ink-2">{l.how}</p>
                 </div>
               </Reveal>
             ))}
           </ol>
+          <div className="mt-6 grid gap-4 md:grid-cols-2">
+            <SmartLink href="/teachers/master-trainer" className="card card-hover flex items-center justify-between gap-4 p-6">
+              <span>
+                <span className="block font-display text-lg font-semibold text-ink">Flywheel Master Trainer</span>
+                <span className="mt-1 block text-muted">Train other teachers to C2. Plus lab technician certification.</span>
+              </span>
+              <ArrowRight className="size-5 shrink-0 text-ink" aria-hidden />
+            </SmartLink>
+            <p className="rounded-[var(--radius-card)] bg-highlight/50 p-6 font-display text-lg font-semibold text-ink">{LAB_RULE}</p>
+          </div>
         </Container>
       </section>
 
@@ -168,7 +175,7 @@ export default function TeachersPage() {
           { href: "/programmes", label: "AI syllabus, Class 1 to 12" },
         ]}
       />
-      <DemoBand title="Train your teachers before the June term." line="C1 is free for every teacher in a partner school." />
+      <DemoBand title="Train your teachers before the June term." line="C1 is free for every teacher. C2 is included in any partnership." />
     </>
   );
 }

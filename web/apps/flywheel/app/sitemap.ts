@@ -7,6 +7,7 @@ import { TOPICS, INSIGHT_ARTICLES, GLOSSARY } from "@/lib/research";
 import { GOV_OFFERS } from "@/lib/government";
 import { TA_PATHS } from "@/lib/ta";
 import { UPDATED } from "@/lib/seo";
+import { ECO_PAGES, PARTNER_ROUTES } from "@/lib/ecosystem";
 
 const BASE = "https://aiflywheel.in";
 
@@ -48,6 +49,9 @@ export default function sitemap(): MetadataRoute.Sitemap {
     ...GOV_OFFERS.map((o) => entry(`/government/${o.slug}`)),
     ...TOPICS.map((t) => entry(`/framework/${t.slug}`)),
     ...TRUST_PAGES.map((t) => entry(`/trust/${t.slug}`, 0.5)),
+    // Ecosystem pages, and the partner and employer routes built alongside them
+    ...ECO_PAGES.map((p) => entry(p.href, p.href === "/ecosystem" ? 0.9 : 0.7)),
+    ...PARTNER_ROUTES.filter((p) => !PAGES.includes(p.href)).map((p) => entry(p.href, p.href === "/partner-program" ? 0.8 : 0.6)),
     ...INSIGHT_ARTICLES.map((a) => entry(`/insights/${a.slug}`, 0.6)),
     ...GLOSSARY.map((g) => entry(`/glossary/${g.slug}`, 0.5)),
     ...TA_PATHS.map((p) => ({ url: `${BASE}${p === "/" ? "/ta" : `/ta${p}`}`, lastModified, changeFrequency: "weekly" as const, priority: 0.6 })),

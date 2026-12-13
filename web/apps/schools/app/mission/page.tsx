@@ -8,14 +8,15 @@ import { FloatEyebrow, HeroPhoto } from "@/components/photos";
 import { QuickAnswers, RelatedLinks } from "@/components/seo";
 import { ANSWERS } from "@/lib/answers";
 import { pageMeta } from "@/lib/seo";
+import { STATE_LADDER } from "@/lib/ecosystem";
 
 export const metadata: Metadata = pageMeta("/mission");
 
 const DISTRICTS = [
-  { name: "District A", schools: 24, teachers: 60, stage: "Example" },
-  { name: "District B", schools: 18, teachers: 42, stage: "Example" },
-  { name: "District C", schools: 30, teachers: 75, stage: "Example" },
-  { name: "District D", schools: 20, teachers: 48, stage: "Example" },
+  { name: "District A", c2t: 14, c1s: 2140, c2s: 310 },
+  { name: "District B", c2t: 9, c1s: 1580, c2s: 190 },
+  { name: "District C", c2t: 21, c1s: 2760, c2s: 420 },
+  { name: "District D", c2t: 11, c1s: 1720, c2s: 240 },
 ];
 
 export default function MissionPage() {
@@ -75,7 +76,7 @@ export default function MissionPage() {
             {[
               { I: School, t: "Classes 3–8 first", l: "Spark and Practitioner, unplugged-first, in every Mission school." },
               { I: Printer, t: "Printed kits", l: "Lesson kits printed and delivered. No device needed for Classes 3–5." },
-              { I: HandHeart, t: "Teachers trained free", l: "Every Mission teacher reaches Aware (C1), in Tamil." },
+              { I: HandHeart, t: "Teachers first", l: "Master Trainers in state institutes; every teacher to C1, then a cohort to C2, in Tamil." },
             ].map(({ I, t, l }, i) => (
               <Reveal key={t} delay={i * 0.06} className="card h-full p-6">
                 <I className="size-7 text-ink" aria-hidden />
@@ -87,10 +88,28 @@ export default function MissionPage() {
         </Container>
       </section>
 
+      <section id="ladder" className="scroll-mt-24 py-16 md:py-24">
+        <Container>
+          <SectionHead eyebrow="For states and districts" title="The ladder a state programme climbs." line="Teachers before labs, always. Each rung makes the next one possible." />
+          <ol className="grid gap-3 sm:grid-cols-2 lg:grid-cols-4">
+            {STATE_LADDER.map((r, i) => (
+              <li key={r.n}>
+                <Reveal delay={i * 0.04} className="card h-full p-5">
+                  <span className="font-mono text-xs text-muted">{r.n}</span>
+                  <p className="mt-1 font-display text-lg font-semibold text-ink">{r.title}</p>
+                  <p className="mt-1 text-[0.95rem] text-muted">{r.line}</p>
+                </Reveal>
+              </li>
+            ))}
+            <li className="flex items-center rounded-[var(--radius-card)] bg-highlight/50 p-5 font-medium text-ink">Non-partisan by design: results belong to the schools and the state, whoever is in office.</li>
+          </ol>
+        </Container>
+      </section>
+
       <section id="progress" className="scroll-mt-24 bg-surface-2/60 py-16 md:py-24">
         <Container>
           <div className="flex flex-col justify-between gap-4 md:flex-row md:items-end">
-            <SectionHead eyebrow="Districts and progress" title="District by district." className="!mb-0" />
+            <SectionHead eyebrow="Districts and progress" title="Counted by level, not enrolment." line="Practitioners and builders, by stage, by district, each quarter: a number that can fall as well as rise." className="!mb-0" />
             <StatusTag status="Illustrative scenario" />
           </div>
           <div className="mt-10 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
@@ -98,21 +117,24 @@ export default function MissionPage() {
               <div key={d.name} className="card p-6">
                 <MapPinned className="size-6 text-ink" aria-hidden />
                 <p className="mt-3 font-display text-xl font-semibold text-ink">{d.name}</p>
-                <p className="mt-1 text-sm text-muted">{d.stage}</p>
-                <dl className="mt-4 grid grid-cols-2 gap-3 border-t border-line pt-4">
-                  <div>
-                    <dt className="text-xs text-muted">Schools</dt>
-                    <dd className="font-display text-2xl font-semibold text-ink">{d.schools}</dd>
-                  </div>
-                  <div>
-                    <dt className="text-xs text-muted">Teachers</dt>
-                    <dd className="font-display text-2xl font-semibold text-ink">{d.teachers}</dd>
-                  </div>
+                <dl className="mt-4 space-y-2 border-t border-line pt-4">
+                  {(
+                    [
+                      ["Teachers at C2", d.c2t],
+                      ["Students at C1", d.c1s],
+                      ["Students at C2", d.c2s],
+                    ] as const
+                  ).map(([k, v]) => (
+                    <div key={k} className="flex items-baseline justify-between gap-3">
+                      <dt className="text-sm text-muted">{k}</dt>
+                      <dd className="font-display text-xl font-semibold text-ink">{v.toLocaleString("en-IN")}</dd>
+                    </div>
+                  ))}
                 </dl>
               </div>
             ))}
           </div>
-          <p className="mt-4 text-sm text-muted">Sample figures to show the reporting format. Live district reports follow the first pilots.</p>
+          <p className="mt-4 text-sm text-muted">Sample figures to show the reporting format. Live district reports follow the first pilots, published independently, including the bad numbers.</p>
         </Container>
       </section>
 
@@ -128,7 +150,7 @@ export default function MissionPage() {
           <ul className="grid gap-3">
             {[
               { I: Languages, t: "Tamil-led lessons and guides", l: "Written in Tamil, not translated after." },
-              { I: WifiOff, t: "An offline hub per cluster", l: "Lessons and Studio demos run on a local hub." },
+              { I: WifiOff, t: "Works with the internet unplugged", l: "Flywheel Edge in cluster schools; a Mobile Flywheel Van for the rest (coming 2028–29)." },
               { I: Printer, t: "Paper first for young classes", l: "Cards, worksheets and floor robots." },
             ].map(({ I, t, l }) => (
               <li key={t} className="card flex gap-4 p-5">
@@ -162,7 +184,7 @@ export default function MissionPage() {
             </div>
           </div>
           <ul className="grid gap-3">
-            {["Cost per school, published", "Outcomes reported by level (C1–C3)", "A district report each term", "Your name on the Mission page, with consent"].map((t) => (
+            {["Cost per school, published", "Outcomes reported by level and stage", "A district report each term", "Your name on the Mission page, with consent"].map((t) => (
               <li key={t} className="rounded-[var(--radius-card)] bg-white/[0.06] p-5 ring-1 ring-white/10">
                 {t}
               </li>
@@ -177,7 +199,7 @@ export default function MissionPage() {
           { href: "/mission/schools", label: "AI curriculum in Tamil, offline" },
           { href: "/mission/progress", label: "District AI literacy progress" },
           { href: "/mission/csr", label: "CSR funding for AI education" },
-          { href: "/teachers/flywheel", label: "AI teacher certification C1–C3" },
+          { href: "/teachers/master-trainer", label: "Flywheel Master Trainer" },
         ]}
       />
 

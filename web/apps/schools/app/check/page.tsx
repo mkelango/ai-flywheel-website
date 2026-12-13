@@ -13,9 +13,9 @@ export default function CheckPage() {
     <>
       <PageHero
         crumbs={[{ label: "Home", href: "/" }, { label: "For Schools", href: "/for-schools" }, { label: "School Flywheel Check" }]}
-        eyebrow="For principals and correspondents"
+        eyebrow="Step 1 of 6 · For principals and correspondents"
         title="School AI readiness check"
-        intro="The School Flywheel Check is a free school AI readiness check: six questions, an instant report and a suggested next step. No sign-up."
+        intro="The School Flywheel Check is a free school AI readiness check: six questions, 15 minutes, an instant report and your next step, usually a demo lesson with your own students. No sign-up."
         className="!pb-8"
       />
       <section className="pb-20">
@@ -28,6 +28,7 @@ export default function CheckPage() {
         links={[
           { href: "/demo", label: "Book an AI curriculum demo" },
           { href: "/for-schools", label: "AI programme for schools in India" },
+          { href: "/ecosystem", label: "Everything your school needs, from one partner" },
           { href: "/trust", label: "Child data privacy for schools" },
         ]}
       />

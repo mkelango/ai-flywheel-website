@@ -10,7 +10,7 @@ import { enAlternates, taMeta } from "./ta";
 export const SITE = "https://aiflywheel.in/schools";
 export const ORG_ID = `${SITE}/#organization`;
 export const SITE_ID = `${SITE}/#website`;
-export const UPDATED = { iso: "2026-10", label: "October 2026" } as const;
+export const UPDATED = { iso: "2026-12", label: "December 2026" } as const;
 
 type Meta = { title: string; description: string; absolute?: boolean };
 
@@ -46,19 +46,47 @@ export const SEO: Record<string, Meta> = {
   },
   "/for-schools": {
     title: "AI Programme for Schools in India",
-    description: "Six steps for a school: check, demo, one-term pilot, annual partnership, Spark Lab and the School mark. Priced per student a year. Start here.",
+    description: "Start with a free check and a demo lesson, pilot one grade band for a term, then grow into a partnership and a lab. Five honest answers for principals.",
   },
   "/partnership": {
     title: "School AI Partnership, Classes 1–12",
-    description: "One annual partnership: lesson kits, teacher training with C1 free, a termly report, Flywheel Day and a parent pack. See what is included.",
+    description: "One annual partnership: lesson kits, teacher C1 free and C2 included, a termly report by class, level and stage, Flywheel Day and a lab when ready.",
   },
   "/lab": {
-    title: "AI Lab for Schools in Tamil Nadu",
-    description: "Spark Lab, an AI and robotics lab in three tiers: Starter ₹1–2 lakh, Standard ₹3–6 lakh, Advanced ₹8–25 lakh (excl. GST). See the tiers.",
+    title: "AI Lab for Schools: Spark and Builders",
+    description: "Spark Lab for Classes 1–8 (₹1–6 lakh) and Builders Lab for 9–12 (₹8–25 lakh), or a yearly service fee. Works offline. Indicative, excl. GST.",
   },
   "/pricing": {
     title: "AI Curriculum Price per Student",
-    description: "Ed 1.1 bands per student a year, excl. GST: Play ₹1,500–2,000 to Builders Club ₹3,000–4,000. Quoted per school. Ask for a quote.",
+    description: "Indicative, excl. GST: ₹2,000–3,000 per student a year for Classes 1–5, ₹3,000–4,500 for 6–12. Labs, teacher C3 and five ways to pay.",
+  },
+  "/ecosystem": {
+    title: "AI Education Ecosystem for Schools",
+    description: "Curriculum for Classes 1–12, a lab, certified teachers, safety, reporting and a way to pay, from one accountable local partner. See what's live.",
+  },
+  "/lab/spark": {
+    title: "Spark Lab: AI Lab for Classes 1–8",
+    description: "Spark Lab specification: 200–500 sq ft or a shared classroom, Flywheel Edge S, junior kits, 8–20 stations. ₹1–6 lakh or ₹0.4–1.8 lakh a year.",
+  },
+  "/lab/builders": {
+    title: "Builders Lab: AI Robotics Lab, Classes 9–12",
+    description: "Builders Lab specification for Classes 9–12 and ITI: robot arm, ROS rover, vision cell, agent bench with a kill switch. ₹8–25 lakh or ₹2.5–7 lakh a year.",
+  },
+  "/school-manager": {
+    title: "School Manager for AI in Schools",
+    description: "For principals and IT: rosters, teacher-owned accounts, a consent ledger, kit setup, offline sync, per-class AI budgets and a classroom view. Coming 2027.",
+  },
+  "/compact": {
+    title: "The Flywheel Compact and 90-Day Go-live",
+    description: "Six commitments each way between your school, your partner and us, and a 90-day go-live through gates G1–G6. Partners are paid on first credentials.",
+  },
+  "/partners": {
+    title: "Find a Flywheel Partner for Your School",
+    description: "Authorised Flywheel partners fit the lab, train your teachers and support your school. First partners listed from February 2027. Or become one.",
+  },
+  "/teachers/master-trainer": {
+    title: "AI Master Trainer for Teachers",
+    description: "Flywheel Master Trainer (train-the-trainer) and lab technician certification, for lead teachers, teacher-training institutes and lab staff.",
   },
   "/pilot": {
     title: "AI Pilot for Schools: One Term",
@@ -78,11 +106,11 @@ export const SEO: Record<string, Meta> = {
   },
   "/teachers": {
     title: "AI Training for Teachers",
-    description: "AI training for school teachers at three levels: Aware (C1), Practitioner (C2), Builder (C3). C1 free in partner schools. Start training.",
+    description: "Flywheel Certified Educator: C1 free for every teacher, C2 included in any partnership, C3 for lead teachers. Plus Master Trainers. Start training.",
   },
   "/teachers/flywheel": {
     title: "AI Teacher Certification C1–C3",
-    description: "Teacher Flywheel certification: Aware (C1), Practitioner (C2) and Builder (C3), each assessed without AI. C1 free in partner schools.",
+    description: "Flywheel Certified Educator: Aware (C1) free, Practitioner (C2) included, Builder (C3) for lead teachers of Classes 9–12. Each assessed without AI.",
   },
   "/teachers/kits": {
     title: "AI Lesson Plans for Teachers",
@@ -106,7 +134,7 @@ export const SEO: Record<string, Meta> = {
   },
   "/parents/safety": {
     title: "Is AI Safe for Children?",
-    description: "Our six safety promises: no AI accounts for Classes 3–5, parent consent first, data in India, never used to train AI. Read how it works.",
+    description: "Our six safety promises: no AI accounts for Classes 1–5, parent consent first, data in India, never used to train AI. Read how it works.",
   },
   "/parents/screen-time": {
     title: "Screen Time in AI Lessons",
@@ -170,7 +198,7 @@ export const SEO: Record<string, Meta> = {
   },
   "/mission": {
     title: "AI Literacy for Government Schools",
-    description: "Mission schools, district progress and the Mission Patron route for CSR funders. Tamil-first and built to work offline. Part of Mission 2047.",
+    description: "The state ladder: Master Trainers first, Tamil content, teachers to C1 and C2, then Spark Labs and vans. Reported by level and stage, not enrolment.",
   },
   "/mission/schools": {
     title: "AI Curriculum in Tamil, Offline",

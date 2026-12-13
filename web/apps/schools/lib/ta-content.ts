@@ -15,6 +15,7 @@ export const TA_STATUS = {
   Proposed: "முன்மொழிவு",
   "Illustrative scenario": "எடுத்துக்காட்டுச் சூழல்",
   "Ed 1.1": "Ed 1.1",
+  Indicative: "தோராய விலை",
   "In preparation": "தயாரிப்பில்",
   Pilot: "முன்னோட்டம்",
   Planned: "திட்டமிடப்பட்டது",

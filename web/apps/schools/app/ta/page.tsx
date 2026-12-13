@@ -113,7 +113,7 @@ export default function TamilHome() {
                         <ShieldCheck className="mt-0.5 size-4 shrink-0" aria-hidden /> {t.aiUse}
                       </span>
                       <span className="mt-auto flex flex-wrap items-center gap-2 pt-5 text-sm text-ink-2">
-                        <span className="font-semibold text-ink">{band(p.price)}</span> / மாணவர் / ஆண்டு <TaStatus status="Ed 1.1" />
+                        <span className="font-semibold text-ink">{band(p.price)}</span> / மாணவர் / ஆண்டு <TaStatus status="Indicative" />
                       </span>
                     </span>
                   </SmartLink>

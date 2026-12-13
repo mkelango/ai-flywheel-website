@@ -1,6 +1,6 @@
 /**
  * "Quick answers": short, answer-first Q&A for people, search and answer engines.
- * Each answer is 35–60 words and states only what the site already says (prices are Ed 1.1 bands or Proposed).
+ * Each answer is 35–60 words and states only what the site already says (prices are Indicative bands or Proposed).
  * Keyed by path; a page renders its set with <QuickAnswers> and one FAQPage JSON-LD.
  */
 import type { QA } from "@/components/seo";
@@ -121,16 +121,24 @@ export const ANSWERS: Record<string, QA[]> = {
 
   "/for-schools": [
     {
-      q: "How can a school introduce AI education?",
-      a: "In six steps: a 15-minute School Flywheel Check, a 45-minute demo lesson, a one-term pilot in one grade band, the annual School Flywheel Partnership, an optional Spark Lab, then the AI Flywheel School mark. Most schools start small, with one class band and one trained teacher.",
+      q: "“We already have a robotics lab.”",
+      a: "Good. If your kit is on our compatibility list, we run our curriculum on it. You are adding the lessons for Classes 1–12, the assessment with a check without AI, and certified teachers, not another box of robots. We look at your lab during the demo visit.",
     },
     {
-      q: "What does an AI programme for schools include?",
-      a: "The School Flywheel Partnership includes lesson kits for every class band, Classes 1–12, in Tamil and English; teacher training with Aware (C1) free for every teacher; a termly school report; Flywheel Day and the Inter-school Challenge; and a parent pack. Spark Lab is optional and quoted separately.",
+      q: "“Our teachers cannot teach this.”",
+      a: "Not yet, and that is normal. Aware (C1) is free for every teacher from the day you sign, Practitioner (C2) is included in the partnership, and no lab is commissioned until your teachers hold C2 and at least one holds C3. Every level takes at least 12 taught hours plus coaching.",
     },
     {
-      q: "How long does it take to start AI in a school?",
-      a: "A pilot takes one term. Schools usually plan in October–December, set budgets in January–April and train teachers to Aware (C1) in April–May, ready for the June term. A pilot can start next term with one class band and one teacher trained before it begins.",
+      q: "“Parents will say AI makes children lazy.”",
+      a: "They are right to ask. Every level, from Class 1 to Class 12, includes one check taken without AI, so a parent can see what their child understood alone. Classes 1–5 learn unplugged, with no AI accounts at all. The termly report shows levels, not screen time.",
+    },
+    {
+      q: "“Where does our children’s data go?”",
+      a: "As little as possible goes anywhere. There are no AI accounts for Classes 1–5, and older students use teacher-owned accounts until 18, only after verified parent consent. With Flywheel Edge, the AI runs inside your building. Data stays in India and is never used to train models.",
+    },
+    {
+      q: "“We cannot afford it.”",
+      a: "Start small: ₹2,000–3,000 per student a year for Classes 1–5 (Indicative, excl. GST), with one grade band for one term first. Take the lab on Lab-as-a-Service instead of a capital build. And we help you check which scheme may fund it, and prepare the paperwork.",
     },
   ],
 
@@ -141,7 +149,7 @@ export const ANSWERS: Record<string, QA[]> = {
     },
     {
       q: "Is teacher training included?",
-      a: "Yes. Aware (C1) is free for every teacher in a partner school, self-paced in Tamil or English. Training to Practitioner (C2) is included for partnership teachers. Workshops run every term, starting with an April–May training window before the June term.",
+      a: "Yes. Aware (C1) is free for every teacher, self-paced in Tamil or English. Practitioner (C2) is included for partnership teachers, and a lead teacher can go on to Builder (C3). Workshops run every term, starting with an April–May training window before the June term.",
     },
     {
       q: "Do parents get a report?",
@@ -152,30 +160,34 @@ export const ANSWERS: Record<string, QA[]> = {
   "/lab": [
     {
       q: "How much does an AI lab for a school cost?",
-      a: "Spark Lab comes in three tiers (Ed 1.1 bands, excl. GST): Starter ₹1–2 lakh for Classes 1–5, Standard ₹3–6 lakh for Classes 1–8 and Advanced ₹8–25 lakh for Classes 1–12. These are one-time set-up estimates. We quote each school after a visit to see rooms, power and network.",
+      a: "Indicative, excl. GST: Spark Lab for Classes 1–8 is ₹1–6 lakh to build, or ₹0.4–1.8 lakh a year as Lab-as-a-Service. Builders Lab for Classes 9–12 and ITI is ₹8–25 lakh, or ₹2.5–7 lakh a year. We quote each school after a visit to see rooms, power and network.",
     },
     {
-      q: "What is the difference between an AI lab and a robotics lab?",
-      a: "A robotics lab holds robots and kits. Spark Lab adds AI: as well as floor robots, block-coded robots and sensors, it has devices that run AI Flywheel Studio for data, generative AI and agents. Agentic Studio arrives from February 2027; until each studio arrives, teachers demonstrate.",
+      q: "Does the lab need the internet?",
+      a: "No. Every lab runs on Flywheel Edge, a small AI box in the room with its own Wi-Fi and a battery for power cuts. Lessons for Classes 1–12 work with the internet unplugged and sync when a link appears. Flywheel Edge is coming in April–June 2027.",
     },
     {
-      q: "Which lab tier suits Classes 1–5?",
-      a: "Starter, at ₹1–2 lakh (excl. GST). It has floor robots and path mats, picture and pattern cards, one teacher device with a projector link and printed lesson kits. Children in Classes 1–5 have no AI accounts, so a teacher screen is enough. Upgrade to Standard when Classes 6–8 join.",
+      q: "When can our lab open?",
+      a: "When your teachers are ready. No lab is commissioned until your teachers hold C2 and at least one holds C3. Spark Lab needs three teachers at C2 and one lead at C3; Builders Lab needs four at C2 and two at C3. A typical go-live takes 90 days.",
     },
   ],
 
   "/pricing": [
     {
       q: "How much does an AI curriculum cost per student?",
-      a: "Per student a year (Ed 1.1 bands, excl. GST): Flywheel Play ₹1,500–2,000 for Classes 1–2, Spark ₹2,000–3,000 for Classes 3–5, Practitioner ₹2,500–3,500 for Classes 6–8 and Builders Club ₹3,000–4,000 for Classes 9–12. Kits, teacher training, the termly report and events are included.",
+      a: "Per student a year (Indicative, excl. GST): Play and Spark for Classes 1–5 are ₹2,000–3,000; Practitioner and Builders Club for Classes 6–12 are ₹3,000–4,500. Lesson kits, teacher C1 and C2, the termly report and events are included. A typical 600-student school in year 3 spends about ₹16–24 lakh all-in a year.",
     },
     {
-      q: "Is GST included in the price?",
-      a: "No. Every price on this site is shown excluding GST, which is added to the invoice at the rate that applies. That covers the per-student bands for each programme and the one-time Spark Lab set-up bands of ₹1–2 lakh, ₹3–6 lakh and ₹8–25 lakh.",
+      q: "What does teacher certification cost?",
+      a: "Aware (C1) is free for every teacher. Practitioner (C2) is included in any partnership. Builder (C3), the lead teacher’s licence to teach the Builders Club for Classes 9–12, is ₹18,000–30,000 per teacher. A student credential at C2 or above, for Classes 6–12, is ₹300–800 (Indicative, excl. GST).",
     },
     {
-      q: "How is a school quoted?",
-      a: "After a 45-minute demo, on site or online. Your quote depends on the class bands you choose and the number of students in each, plus a Spark Lab tier if you want one. The estimator on this page gives a first figure; nothing you enter is sent.",
+      q: "Can we pay for a lab over time?",
+      a: "Yes. Lab-as-a-Service is one yearly fee over 3–5 years covering kit, refresh, support, teacher certification and reporting: ₹0.4–1.8 lakh a year for Spark Lab (Classes 1–8) or ₹2.5–7 lakh for Builders Lab (Classes 9–12). Or build once and pay only the curriculum licence each year.",
+    },
+    {
+      q: "Can a government scheme or CSR pay for it?",
+      a: "Often, yes. We help you map your plan to Atal Tinkering Labs, PM SHRI, CBSE skill labs, state missions or CSR, and prepare the paperwork. We are not empanelled under any scheme, so we never promise funding. Government and aided schools can also join through a state or district programme.",
     },
   ],
 
@@ -242,11 +254,11 @@ export const ANSWERS: Record<string, QA[]> = {
   "/teachers": [
     {
       q: "How can teachers learn to teach AI?",
-      a: "Through Teacher Flywheel. Teachers start at Aware (C1), self-paced in Tamil or English, then teach from ready-made lesson kits for their class band. Workshops run every term, from an April–May training window to mid-year clinics, and a moderated community shares a free lesson every month.",
+      a: "Through Flywheel Certified Educator, the Teacher Flywheel programme. Teachers start at Aware (C1), self-paced in Tamil or English, then teach from ready-made lesson kits for their class band. Every level is at least 12 taught hours plus coaching in class, not a two-hour webinar.",
     },
     {
       q: "Is AI training free for teachers?",
-      a: "Aware (C1) is free for every teacher in a partner school. Practitioner (C2) is included for teachers in a School Flywheel Partnership. Builder (C3) is for lead teachers and club leads. No teacher needs to be an AI expert on day one.",
+      a: "Aware (C1) is free for every teacher. Practitioner (C2) is included in any School Flywheel Partnership. Builder (C3), the lead teacher’s licence to teach the Builders Club for Classes 9–12, is ₹18,000–30,000 per teacher (Indicative, excl. GST). No teacher needs to be an AI expert on day one.",
     },
     {
       q: "Can teachers train in Tamil?",
@@ -257,15 +269,15 @@ export const ANSWERS: Record<string, QA[]> = {
   "/teachers/flywheel": [
     {
       q: "What AI certification can a school teacher get?",
-      a: "Teacher Flywheel has three levels: Aware (C1), Practitioner (C2) and Builder (C3). Each is earned with real work and issued as an Open Badges 3.0 credential that anyone can verify on this site. It is AI Flywheel’s own certification, not a CBSE or NCERT one.",
+      a: "Flywheel Certified Educator has three levels: Aware (C1), Practitioner (C2) and Builder (C3). Each is earned with real work and one check without AI, and issued by AI Flywheel as an Open Badges 3.0 credential anyone can verify. It is AI Flywheel’s own certification, not a CBSE or NCERT one.",
     },
     {
       q: "How is the Aware (C1) level assessed?",
-      a: "By a scenario quiz taken without AI. Teachers study Aware (C1) at their own pace, in Tamil or English, then take the quiz on their own, with no AI tool open. C1 is free for every teacher in a partner school, and the credential is an Open Badges 3.0 badge.",
+      a: "By a scenario quiz taken without AI. Teachers study Aware (C1) at their own pace, in Tamil or English, then take the quiz on their own, with no AI tool open. C1 is free for every teacher, and the credential is an Open Badges 3.0 badge.",
     },
     {
       q: "How does a teacher go from C1 to C3?",
-      a: "Aware (C1) comes first. Practitioner (C2) shows safe use of AI in lesson planning: a logged use, plus the same task done unaided. Builder (C3) means redesigning one unit, teaching it and reviewing it with a mentor. Teachers at Leader (C4) can become Knowledge Partners.",
+      a: "Aware (C1) comes first. Practitioner (C2) shows safe use of AI in lesson planning: a logged use, plus the same task done unaided. Builder (C3) takes one unit through the gates and ends with an oral defence; it licenses a lead teacher to run the Builders Club for Classes 9–12.",
     },
   ],
 
@@ -280,7 +292,7 @@ export const ANSWERS: Record<string, QA[]> = {
     },
     {
       q: "How much does the school programme cost parents?",
-      a: "Your school decides. We charge the school a yearly band per student, from ₹1,500–2,000 for Classes 1–2 to ₹3,000–4,000 for Classes 9–12 (excl. GST). The school chooses whether that is part of the annual fee or charged separately. AI Flywheel Kids camps are separate and optional.",
+      a: "Your school decides. We charge the school a yearly band per student, from ₹2,000–3,000 for Classes 1–5 to ₹3,000–4,500 for Classes 6–12 (Indicative, excl. GST). The school chooses whether that is part of the annual fee or charged separately. AI Flywheel Kids camps are separate and optional.",
     },
     {
       q: "Is it safe for my child?",
@@ -473,6 +485,50 @@ export const ANSWERS: Record<string, QA[]> = {
     {
       q: "How is CSR money spent?",
       a: "On printed kits and robot sets, teacher training and coaching, offline hubs for school clusters, and reporting with independent checks. The exact split for each district is published in its plan; the split shown on this page is an illustrative scenario.",
+    },
+  ],
+
+  "/ecosystem": [
+    {
+      q: "What does the AI Flywheel Education Ecosystem include for a school?",
+      a: "Everything a school needs for AI education, Classes 1–12: the curriculum and lesson kits, certified teachers, a lab with Flywheel Edge and four kits, School Manager, safety and consent, a termly report and ways to pay. One accountable local partner delivers it under the Flywheel Compact.",
+    },
+    {
+      q: "Is all of it available today?",
+      a: "No, and we say so. The curriculum for Classes 1–12, teacher C1 and the safety rules are live. Lab specification sheets come in January–March 2027, Flywheel Edge in April–June 2027, School Manager in July–September 2027 and the kits from July 2027 to March 2028.",
+    },
+  ],
+
+  "/compact": [
+    {
+      q: "What is the Flywheel Compact?",
+      a: "A three-way agreement between your school, your partner and AI Flywheel. Your school commits to a timetable slot, named teachers, a named owner, consent and safety, participation and honesty. We and the partner commit to matching promises, from lesson kits to a termly report for every class.",
+    },
+    {
+      q: "How long does it take to go live?",
+      a: "About 90 days, through six gates. G1 checks the slot, owner and teachers; G2 the site; G3 teacher C1; G4 the install; G5 an observed lesson and C2; G6 the first credentials for your students. If a gate isn’t passed, the next step waits.",
+    },
+  ],
+
+  "/school-manager": [
+    {
+      q: "What is School Manager?",
+      a: "The console for principals and IT coordinators: rosters, teacher-owned accounts from Class 6, a parent consent ledger, zero-touch kit setup, offline sync, per-class AI budgets, a classroom view with lock and hand-back, and an asset register. It is coming in July–September 2027.",
+    },
+    {
+      q: "Can we control what AI costs?",
+      a: "Yes. The principal sets an AI budget for each class, and use stops at the cap, so next year’s cost is a number you choose. Classes 1–5 have no AI accounts at all, and with Flywheel Edge most AI runs in your building with no usage bill.",
+    },
+  ],
+
+  "/partners": [
+    {
+      q: "What does a Flywheel partner do for my school?",
+      a: "An authorised partner near you surveys the room, fits the lab, installs Flywheel Edge and the kits, trains your teachers to C2 and supports you. AI Flywheel stays accountable for the curriculum and issues every level. The first authorised partners are listed from February 2027.",
+    },
+    {
+      q: "How is the partner paid?",
+      a: "On results. Your partner is paid when your first student credentials are issued, not when the boxes arrive. That way the partner cares that your teachers are certified and your classes reach a level, not just that the lab is fitted.",
     },
   ],
 

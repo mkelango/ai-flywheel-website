@@ -1,8 +1,8 @@
 # AI Flywheel at Schools
 
-> AI Flywheel at Schools (https://aiflywheel.in/schools/) offers a class-by-class AI literacy curriculum for CBSE, ICSE and State Board schools in India, Classes 1–12, in Tamil and English: lesson kits, teacher training from Aware (C1) to Builder (C3), and Spark Lab, an AI and robotics lab. Children learn to make things with AI and to question it. Safe by design: no AI accounts for Classes 3–5, verified parent consent first, children's data kept in India and never used to train AI models. A part of AI Flywheel (https://aiflywheel.in), a brand of Inevitra Advisory.
+> AI Flywheel at Schools (https://aiflywheel.in/schools/) offers a class-by-class AI literacy curriculum for CBSE, ICSE and State Board schools in India, Classes 1–12, in Tamil and English: lesson kits, teacher training from Aware (C1) to Builder (C3), and a lab ladder (Spark Lab for Classes 1–8, Builders Lab for 9–12), from one accountable local partner. Children learn to make things with AI and to question it. Safe by design: no AI accounts for Classes 1–5, verified parent consent first, children's data kept in India and never used to train AI models. A part of AI Flywheel (https://aiflywheel.in), a brand of Inevitra Advisory.
 
-Prices are Ed 1.1 bands per student a year, excluding GST, quoted per school. Kids prices are Proposed. Content updated October 2026. Full facts: https://aiflywheel.in/schools/llms-full.txt
+Prices are Indicative rupee bands, excluding GST, quoted per school. Kids prices are Proposed. Content updated December 2026. Full facts: https://aiflywheel.in/schools/llms-full.txt
 
 ## Schools
 
@@ -13,10 +13,16 @@ Prices are Ed 1.1 bands per student a year, excluding GST, quoted per school. Ki
 - [AI for Classes 6 to 8: Flywheel Practitioner](https://aiflywheel.in/schools/programmes/practitioner): make with AI, then check, cite and label it
 - [AI and robotics club, Classes 9–12: Flywheel Builders Club](https://aiflywheel.in/schools/programmes/builders-club): real projects and a capstone
 - [CBSE AI curriculum, Class 3 to 8](https://aiflywheel.in/schools/programmes/boards): board alignment for CBSE, ICSE and TN State Board
-- [AI programme for schools in India](https://aiflywheel.in/schools/for-schools): the six steps from check to School mark
+- [AI programme for schools in India](https://aiflywheel.in/schools/for-schools): six steps from a free check to Flywheel Day, and five honest answers
+- [AI education ecosystem for schools](https://aiflywheel.in/schools/ecosystem): twelve layers in four planes, with status, from one partner
 - [School Flywheel Partnership](https://aiflywheel.in/schools/partnership): what the annual partnership includes
-- [AI curriculum price per student](https://aiflywheel.in/schools/pricing): price bands and an estimator
-- [AI lab for schools in Tamil Nadu](https://aiflywheel.in/schools/lab): Spark Lab tiers and costs
+- [AI curriculum price per student](https://aiflywheel.in/schools/pricing): Indicative bands, five ways to pay and an estimator
+- [AI lab ladder for schools](https://aiflywheel.in/schools/lab): Spark Lab, Builders Lab, the Mobile Flywheel Van, Flywheel Edge and the four kits
+- [Spark Lab specification, Classes 1–8](https://aiflywheel.in/schools/lab/spark)
+- [Builders Lab specification, Classes 9–12](https://aiflywheel.in/schools/lab/builders)
+- [School Manager](https://aiflywheel.in/schools/school-manager): for principals and IT, coming July–September 2027
+- [The Flywheel Compact](https://aiflywheel.in/schools/compact): six mutual commitments and the 90-day go-live
+- [Find a Flywheel partner](https://aiflywheel.in/schools/partners): authorised partners listed from February 2027
 - [AI pilot programme for schools](https://aiflywheel.in/schools/pilot): one class band for one term
 - [School AI readiness check](https://aiflywheel.in/schools/check): six questions, instant report
 - [AI curriculum demo](https://aiflywheel.in/schools/demo): book a 45-minute sample lesson
@@ -25,8 +31,9 @@ Prices are Ed 1.1 bands per student a year, excluding GST, quoted per school. Ki
 
 ## Teachers
 
-- [AI training for teachers](https://aiflywheel.in/schools/teachers): Teacher Flywheel, kits, workshops and community
-- [AI teacher certification C1–C3](https://aiflywheel.in/schools/teachers/flywheel): levels and how each is assessed
+- [AI training for teachers](https://aiflywheel.in/schools/teachers): Flywheel Certified Educator, kits, workshops and community
+- [AI teacher certification C1–C3](https://aiflywheel.in/schools/teachers/flywheel): C1 free, C2 included, C3 for lead teachers
+- [Flywheel Master Trainer](https://aiflywheel.in/schools/teachers/master-trainer): train-the-trainer and lab technician certification
 - [AI lesson plans for teachers](https://aiflywheel.in/schools/teachers/kits): lesson kits and assessment guides
 - [AI workshops for teachers](https://aiflywheel.in/schools/teachers/workshops): the termly calendar
 - [AI teacher community](https://aiflywheel.in/schools/teachers/community): lesson of the month and the Knowledge Partner path
@@ -54,14 +61,14 @@ Prices are Ed 1.1 bands per student a year, excluding GST, quoted per school. Ki
 
 ## Government schools and CSR
 
-- [AI literacy for government schools](https://aiflywheel.in/schools/mission): Mission schools, part of Mission 2047
+- [AI literacy for government schools](https://aiflywheel.in/schools/mission): the state ladder and Mission schools, part of Mission 2047
 - [AI curriculum in Tamil, offline](https://aiflywheel.in/schools/mission/schools): Tamil-first, offline-first delivery
 - [District AI literacy progress](https://aiflywheel.in/schools/mission/progress): reporting by level and stage
 - [CSR funding for AI education](https://aiflywheel.in/schools/mission/csr): the Mission Patron route
 
 ## Trust and contact
 
-- [Child data privacy for schools](https://aiflywheel.in/schools/trust): the Trust centre
+- [Child data privacy for schools](https://aiflywheel.in/schools/trust): the Trust centre and published trust commitments
 - [Children's privacy notice](https://aiflywheel.in/schools/trust/children-privacy)
 - [Data processing terms for schools](https://aiflywheel.in/schools/trust/processing-terms)
 - [AI feature register](https://aiflywheel.in/schools/trust/ai-register)

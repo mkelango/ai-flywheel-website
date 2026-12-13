@@ -82,10 +82,10 @@ FY28 runs April 2027 to March 2028. First batch dates may move before launch.
 ## Colleges and universities
 
 - One annual MoU covers credit courses, faculty development, Campus Labs, challenges and outcome reporting.
-- Tiers (Proposed): Associate, Partner, Centre of Excellence. Fees quoted per campus.
+- Tiers (Proposed): Associate, Partner, Centre of Excellence.
 - Credit courses (mapped to C2 and C3): AI Foundations, Generative AI, Agentic AI Engineering, Models and Data, Physical AI. Syllabus, assessments and teaching kits included; credit value is set by the college's board.
 - Faculty Flywheel (FDP): faculty to C1, C2 and C3; the capstone is a redesigned unit they teach. Builders can teach the credit courses.
-- Campus Labs, each running its studio, set-up quoted per campus: Agentic Lab (Agentic Studio, opens February 2027), Model Lab, Generative Lab and Robotic Lab (FY28).
+- Campus Studio Labs, each running its studio, with indicative build and Lab-as-a-Service bands (see the lab ladder below): Agentic Studio Lab (opens first; Agentic Studio early access February 2027), Model Studio Lab, Generative Studio Lab and Robotic Studio Lab (opens last).
 - Inter-college challenges run as one DRIVE turn, with finals at the Inevitable Summit.
 
 ## Government
@@ -99,8 +99,28 @@ FY28 runs April 2027 to March 2028. First batch dates may move before launch.
 
 ## Partners
 
-- Knowledge Partners: Leader (C4) or above plus train-the-trainer; 15 to 25% revenue share (Ed 1.1).
+- Knowledge Partners: Leader (C4) or above plus train-the-trainer; a revenue share set in the partner agreement.
+- Flywheel Partner Programme (https://aiflywheel.in/partner-program): five partner types (Authorised, Premium, Learning, Ecosystem, Country) and three tiers (Registered, Certified, Elite), recertified each year on outcomes; launches February 2027. Find a partner: https://aiflywheel.in/partners. For employers: https://aiflywheel.in/employers.
 - Partner campuses and logos are shown only with written permission.
+
+## The AI Flywheel Education Ecosystem
+
+- What it is: everything an institution needs to teach AI, from one partner. One MoU, one accountable partner, one invoice: curriculum, machines, certified teachers and finance. Page: https://aiflywheel.in/ecosystem
+- Twelve layers in four planes, with status as of December 2026:
+  - The Spine: 01 Framework & Standard (Live); 02 Curriculum & Content (Partial / in progress); 03 Assessment & Credentials (Partial / in progress).
+  - The Machine: 04 Machines & Kits (Coming Apr–Jun 2027, Flywheel Edge v1 reference design; kits Jul 2027 to Mar 2028); 05 Labs & Spaces (lab specification sheets Jan–Mar 2027; Mobile Flywheel Van 2028–29); 06 Platform & Software (Agentic Studio early access Feb 2027, at the Inevitable Summit); 07 Deploy, Manage & Control (School & Campus Manager v1, Jul–Sep 2027).
+  - The People: 08 Educators & Leaders; 09 Access, Language & Inclusion (Tamil and English today); 10 Community, Challenge & Career. All Partial / in progress.
+  - Trust & Trade: 11 CORE Governance, Safety & Sovereignty (Partial / in progress); 12 Finance, Delivery & Partners (partner programme launches Feb 2027).
+- Flywheel Edge: an offline-first classroom appliance. Works with the internet unplugged; children's work stays in the building. Edge S (Classes 1–8) ₹60,000–90,000; Edge B (Classes 9–12, ITIs) ₹1.6–2.4 lakh; Edge C (campus) ₹6–18 lakh. Indicative, excl. GST. One Edge S at about ₹75,000 over five years is about ₹25 per student a year for a school of 600 (indicative).
+- Kits, one per stage: KNOW (data and sensing), MAKE (creator), DO (agent bench), MOVE (machine), each in three bands: Classes 1–8, Classes 9–12 and ITI, campus. Certified, not exclusive: a published compatibility list.
+- Lab ladder (indicative build; Lab-as-a-Service a year; excl. GST): Spark Lab ₹1–6 lakh, ₹0.4–1.8 lakh; Builders Lab ₹8–25 lakh, ₹2.5–7 lakh; Campus Studio Lab ₹15–80 lakh, ₹5–22 lakh; Centre of Excellence ₹1.5–10 crore, ₹40 lakh–2.5 crore; Mobile Flywheel Van ₹35–60 lakh, ₹12–20 lakh. The Agentic Studio Lab opens first.
+- Commissioning rule: no lab is commissioned until its teachers are certified and the first credentials are issued.
+- Four ways to pay: per-student licence; capital build; Lab-as-a-Service over 3 to 5 years (kit, refresh, support, curriculum, teacher certification, reporting, buyback); a state or CSR programme per district. We help institutions map to schemes such as Atal Tinkering Labs, PM SHRI, CBSE skill labs, AICTE NEAT, IndiaAI FutureSkills, state missions and CSR; eligibility is decided by each scheme.
+- The Flywheel Compact: six mutual commitments and a 90-day go-live in six gates (G1 Readiness, G2 Site, G3 Capacity, G4 Install, G5 Teaching, G6 Live). The credential is awarded by AI Flywheel alone.
+- Educators: Flywheel Certified Educator C1 (free), C2 (included in any partnership), C3 (licence to teach the Builders Club and credit courses); Faculty Flywheel; Flywheel Master Trainer; a leadership programme for boards and principals. Minimum dose: 12 taught hours plus coaching.
+- Trust commitments: student data stays in India; student work is never used to train models; no student AI accounts below Class 6, teacher-owned accounts until 18; verifiable parental consent; no tracking, profiling or advertising aimed at students; photographs only with written consent; annual third-party audit (Proposed). Page: https://aiflywheel.in/trust#commitments
+- Measurement: people by level and stage, not enrolments. The C1 to C5 framework is proposed and not yet externally validated; the pilot result will be published, including what did not work.
+- Prices on ecosystem pages are indicative planning bands, not quotes.
 
 ## Dates
 

@@ -11,21 +11,62 @@ export type Step = { t: string; d: string; href?: string };
 /* ───────── Campus partnership ───────── */
 
 export const PARTNERSHIP_STEPS: Step[] = [
-  { t: "Consult", d: "A campus consultation with leadership and IQAC." },
+  { t: "Consult", d: "A campus consultation with the chairman, the principal or dean, IQAC and the placement head." },
   { t: "Pilot one department", d: "One credit course and one faculty batch." },
-  { t: "Sign the MoU", d: "Courses, faculty, challenges and reporting." },
-  { t: "Open the labs", d: "Campus Labs set up, each running its studio.", href: "/campus-labs" },
+  { t: "Sign the MoU", d: "One annual MoU: courses, faculty, labs, challenges, research and reporting." },
+  { t: "Open the labs", d: "Agentic first. A lab is commissioned only when its faculty are certified.", href: "/campus-labs" },
+];
+
+/** The three people inside one institution who sign off, and what each gets. */
+export const HE_BUYERS: { who: string; wants: string; gets: string }[] = [
+  { who: "Chairman or Vice-Chancellor", wants: "Differentiation, rankings and admissions.", gets: "A prospectus that can name AI Studio Labs on campus and a credential employers verify in one click." },
+  { who: "Principal, dean and IQAC", wants: "Accreditation evidence, credit compliance and faculty development.", gets: "Reports by level and stage for NAAC and NBA files; courses your board can adopt; faculty certified to teach them." },
+  { who: "Placement head", wants: "Offers, salaries and recruiter relationships.", gets: "Students who arrive at interviews with a portfolio of gated work and a verifiable level, not a certificate of attendance." },
+];
+
+/** The six components of one annual MoU. */
+export const MOU_COMPONENTS: Step[] = [
+  { t: "Credit courses", d: "Semester courses mapped to C2 and C3, with syllabus, assessments and teaching kits; electives and a minor.", href: "/credit-courses" },
+  { t: "Faculty Flywheel", d: "Faculty to C1, C2 and C3. Only C3 faculty teach the credit courses.", href: "/faculty" },
+  { t: "Campus Studio Labs", d: "Agentic first, then Model and Generative, then Robotic, each opening with its Studio.", href: "/campus-labs" },
+  { t: "Challenges", d: "An inter-college hackathon run as one DRIVE turn, finals at the Inevitable Summit.", href: "/challenges" },
+  { t: "Research", d: "A research agenda of 100 open questions, Indian-language evaluation sets, co-supervision and open publication." },
+  { t: "Outcome reporting", d: "Students and faculty by level, C1 to C5, and by stage, for accreditation and placement. Never enrolments." },
 ];
 
 export const TIERS = ["Associate", "Partner", "Centre of Excellence"] as const;
 
+export const TIER_SUMMARY: Record<(typeof TIERS)[number], string> = {
+  Associate: "Credit courses and faculty development. No lab.",
+  Partner: "Adds one or two Studio Labs and the Challenge.",
+  "Centre of Excellence": "All four labs, a research office, Master Trainer production, and the right to train other campuses in your region under our certification.",
+};
+
 export const TIER_ROWS: { feature: string; values: [string, string, string] }[] = [
-  { feature: "Credit courses", values: ["One course", "Up to a minor", "Full minor and electives"] },
-  { feature: "Faculty Flywheel", values: ["One batch to C1", "Batches to C2", "Batches to C3; Knowledge Partner path"] },
-  { feature: "Campus Labs", values: ["—", "One lab", "Two or more labs"] },
+  { feature: "Credit courses", values: ["Courses", "Courses and a minor", "Full minor and electives"] },
+  { feature: "Faculty Flywheel", values: ["Batches to C2", "Batches to C3", "C3 and C4; Master Trainers"] },
+  { feature: "Campus Studio Labs", values: ["–", "One or two", "All four"] },
   { feature: "Challenges", values: ["Students enter", "Host a campus round", "Host a regional round"] },
+  { feature: "Research", values: ["The open questions", "Co-supervision", "A research office"] },
+  { feature: "Train other campuses", values: ["–", "–", "In your region, under our certification"] },
   { feature: "Outcome reporting", values: ["Annual", "Each semester", "Live dashboard"] },
-  { feature: "Fee", values: ["Quoted per campus", "Quoted per campus", "Quoted per campus"] },
+];
+
+/** Indicative higher-education prices, in rupees, excluding GST. To be tested with institutions. */
+export const HE_PRICES: { item: string; basis: string; price: string; href?: string }[] = [
+  { item: "Credit course licence", basis: "Per student, per course", price: "₹1,200–2,500", href: "/credit-courses" },
+  { item: "Campus platform and Studio seats", basis: "Per seat, a year", price: "₹1,500–4,000" },
+  { item: "Faculty Flywheel to C2", basis: "Per faculty member", price: "₹12,000–20,000", href: "/faculty" },
+  { item: "Faculty Flywheel to C3, with teaching licence", basis: "Per faculty member", price: "₹35,000–60,000", href: "/faculty" },
+  { item: "Campus Studio Lab", basis: "Build, or Lab-as-a-Service a year", price: "₹15–80 lakh, or ₹5–22 lakh a year", href: "/campus-labs" },
+  { item: "Centre of Excellence", basis: "Build, or Lab-as-a-Service a year", price: "₹1.5–10 crore, or ₹40 lakh–2.5 crore a year", href: "/campus-labs#centre" },
+];
+
+/** The research wedge: three areas open to any campus with a Model Studio Lab and a supervisor. */
+export const RESEARCH_AREAS: Step[] = [
+  { t: "Evaluation science", d: "How to measure models well: a field that is badly underdeveloped and needs no frontier compute." },
+  { t: "Low-resource Indian languages", d: "Indian languages are under-served, and the data is local to your campus." },
+  { t: "The floor", d: "Ontology, data readiness and decision models inside Indian institutions." },
 ];
 
 /* ───────── Credit courses ───────── */
@@ -69,12 +110,17 @@ export type Lab = {
   lifecycle: string;
   builds: string[];
   programme: string;
+  /** Departments that buy this lab, and why. */
+  departments: string;
+  why: string;
+  order: string;
+  spec: { area: string; compute: string; equipment: string; faculty: string; build: string; laas: string };
 };
 
 export const LABS: Lab[] = [
   {
     slug: "agentic",
-    name: "Agentic Lab",
+    name: "Agentic Studio Lab",
     color: "#D98B0B",
     stage: "agentic",
     runs: "Agentic Studio",
@@ -86,10 +132,14 @@ export const LABS: Lab[] = [
     lifecycle: "ADLC",
     builds: ["An agent with evals at shipping settings", "A tested kill switch", "A gate log, G1 to G6"],
     programme: "agentic-ai-engineer",
+    departments: "CS, IT, MCA and management",
+    why: "The largest cohorts, the most placement pressure, the lowest capital cost and the most visible hiring demand today.",
+    order: "Opens first",
+    spec: { area: "800–1,200 sq ft", compute: "Flywheel Edge C", equipment: "Agent workstations; multi-agent orchestration bench; observability wall; red-team bench for prompt-injection work; project bays for teams of 4–6", faculty: "2 × C3, 1 × C4", build: "₹15–45 lakh", laas: "₹5–13 lakh" },
   },
   {
     slug: "model",
-    name: "Model Lab",
+    name: "Model Studio Lab",
     color: "#3B4BA8",
     stage: "foundation",
     runs: "Model Studio",
@@ -101,10 +151,14 @@ export const LABS: Lab[] = [
     lifecycle: "MDLC",
     builds: ["A golden set in an Indian language", "A blind model bake-off", "A model census card"],
     programme: "model-engineer",
+    departments: "Data science, AI, statistics and linguistics",
+    why: "Research credibility: Indian-language evaluation sets are a publishable, fundable frontier open to any university.",
+    order: "Second",
+    spec: { area: "800–1,200 sq ft", compute: "Flywheel Edge C, 1–2 GPUs", equipment: "Data platform bench; golden-set authoring station; bake-off rig; Indian-language evaluation-set tooling; model census board; sensor mesh", faculty: "2 × C3, 1 × C4", build: "₹20–60 lakh", laas: "₹6–17 lakh" },
   },
   {
     slug: "generative",
-    name: "Generative Lab",
+    name: "Generative Studio Lab",
     color: "#B8306F",
     stage: "generative",
     runs: "Generative Studio",
@@ -116,10 +170,14 @@ export const LABS: Lab[] = [
     lifecycle: "GDLC",
     builds: ["A content pipeline others use", "A rights and provenance ledger", "A disclosure policy"],
     programme: "generative-ai-engineer",
+    departments: "Media, design, journalism, commerce and marketing",
+    why: "Brings non-engineering departments in, which turns a department purchase into a campus one.",
+    order: "Second",
+    spec: { area: "900–1,400 sq ft", compute: "Flywheel Edge C, render node", equipment: "Creator stations; audio booth; 3D capture; rights-ledger and provenance bench; synthetic-data station; XR where required", faculty: "2 × C3, 1 × C4", build: "₹18–55 lakh", laas: "₹5–15 lakh" },
   },
   {
     slug: "robotic",
-    name: "Robotic Lab",
+    name: "Robotic Studio Lab",
     color: "#13827F",
     stage: "physical",
     runs: "Robotic Studio + hardware",
@@ -131,8 +189,25 @@ export const LABS: Lab[] = [
     lifecycle: "RDLC",
     builds: ["A cell passed through a simulation gate", "A bench test with logged interventions", "A safety case"],
     programme: "physical-ai-robotics-engineer",
+    departments: "Mechanical, ECE and mechatronics; ITIs and polytechnics",
+    why: "The highest capital and the longest payback, so it opens only with an industry-project or apprenticeship commitment attached.",
+    order: "Opens last",
+    spec: { area: "1,200–1,500 sq ft", compute: "Flywheel Edge C, simulation cluster", equipment: "Cobot arm; mobile manipulator; indoor drone cage; motion capture; digital-twin cluster; safety-fenced cell with certified interlocks", faculty: "2 × C3, 1 × C4, 1 safety engineer", build: "₹35–80 lakh", laas: "₹10–22 lakh" },
   },
 ];
+
+/** The Centre of Excellence: all four Studio Labs under one roof. Indicative prices, excl. GST. */
+export const CENTRE_SPEC = {
+  area: "2,500–6,000 sq ft",
+  compute: "Multi-node shared compute",
+  equipment: "All four Studio Labs; research and industry-project office; Master Trainer cohort room; public demonstration space",
+  faculty: "6 × C3, 3 × C4, 1 × C5",
+  build: "₹1.5–10 crore",
+  laas: "₹40 lakh–2.5 crore",
+};
+
+/** Printed on every specification sheet. */
+export const COMMISSIONING_RULE = "No lab is commissioned, invoiced or counted as delivered until its faculty hold the certifications in its specification and the first credentials have been issued.";
 
 export function getLab(slug: string) {
   return LABS.find((l) => l.slug === slug);

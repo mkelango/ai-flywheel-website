@@ -11,7 +11,8 @@ import { PROGRAMMES } from "@/lib/data";
 import { QuickAnswers, RelatedLinks } from "@/components/seo";
 import { ANSWERS } from "@/lib/answers";
 import { pageMeta } from "@/lib/seo";
-import { COMMUNITY, KIT_CONTENTS, PARTNER_PATH, TEACHER_LEVELS, TEACHER_TOPICS, TEACHER_TOPIC_META, WORKSHOP_CALENDAR, type TeacherTopic } from "@/lib/offer";
+import { LAB_RULE, MIN_DOSE } from "@/lib/ecosystem";
+import { COMMUNITY, KIT_CONTENTS, MASTER_TRAINER, PARTNER_PATH, TEACHER_LEVELS, TEACHER_TOPICS, TEACHER_TOPIC_META, WORKSHOP_CALENDAR, type TeacherTopic } from "@/lib/offer";
 
 type Props = { params: Promise<{ topic: string }> };
 
@@ -27,13 +28,18 @@ const TEACHER_RELATED: Record<TeacherTopic, { href: string; label: string }[]> =
     { href: "/teachers/workshops", label: "AI workshops for teachers" },
     { href: "/mark", label: "AI school certification" },
   ],
+  "master-trainer": [
+    { href: "/teachers/flywheel", label: "Flywheel Certified Educator C1–C3" },
+    { href: "/mission", label: "State programmes and Master Trainers" },
+    { href: "/lab", label: "The school lab ladder" },
+  ],
   kits: [
     { href: "/programmes", label: "AI syllabus, Class 1 to 12" },
     { href: "/programmes/boards", label: "CBSE AI curriculum, Class 3 to 8" },
-    { href: "/teachers/flywheel", label: "AI teacher certification C1–C3" },
+    { href: "/teachers/flywheel", label: "Flywheel Certified Educator C1–C3" },
   ],
   workshops: [
-    { href: "/teachers/flywheel", label: "AI teacher certification C1–C3" },
+    { href: "/teachers/flywheel", label: "Flywheel Certified Educator C1–C3" },
     { href: "/teachers/kits", label: "AI lesson plans for teachers" },
     { href: "/events", label: "Inter-school AI challenge" },
   ],
@@ -65,7 +71,7 @@ export default async function TeacherTopicPage({ params }: Props) {
         eyebrow={m.label}
         title={m.title}
         intro={m.intro}
-        updated={topic === "flywheel"}
+        updated={topic === "flywheel" || topic === "master-trainer"}
         art={topic === "flywheel" ? <TeacherArt className="mx-auto w-full max-w-md" /> : undefined}
         actions={
           topic === "kits" ? (
@@ -80,12 +86,13 @@ export default async function TeacherTopicPage({ params }: Props) {
         }
       />
       {topic === "flywheel" && <Flywheel />}
+      {topic === "master-trainer" && <MasterTrainer />}
       {topic === "kits" && <Kits />}
       {topic === "workshops" && <Workshops />}
       {topic === "community" && <Community />}
       {ANSWERS[`/teachers/${topic}`] && <QuickAnswers items={ANSWERS[`/teachers/${topic}`]} eyebrow="Questions teachers ask" />}
       <RelatedLinks links={TEACHER_RELATED[topic]} />
-      <DemoBand title="Train your teachers before the June term." line="Aware (C1) is free for every teacher in a partner school." />
+      <DemoBand title="Train your teachers before the June term." line="Aware (C1) is free for every teacher. C2 is included in any partnership." />
     </>
   );
 }
@@ -118,7 +125,41 @@ function Flywheel() {
             </Reveal>
           ))}
         </ol>
-        <p className="mt-6 text-muted">The same level words children use, from C1 to C3.</p>
+        <div className="mt-6 grid gap-4 md:grid-cols-2">
+          <p className="card p-6 text-ink-2">
+            <span className="block font-display text-lg font-semibold text-ink">The minimum dose</span>
+            {MIN_DOSE}
+          </p>
+          <p className="rounded-[var(--radius-card)] bg-highlight/50 p-6 font-display text-lg font-semibold text-ink">{LAB_RULE}</p>
+        </div>
+        <p className="mt-6 text-muted">The same level words children use, from C1 to C3. Every credential is issued by AI Flywheel as an Open Badge anyone can verify.</p>
+      </Container>
+    </section>
+  );
+}
+
+function MasterTrainer() {
+  return (
+    <section className="pb-16 md:pb-24">
+      <Container>
+        <div className="grid gap-4 md:grid-cols-2">
+          {MASTER_TRAINER.map((m, i) => (
+            <Reveal key={m.title} delay={i * 0.08} className="card h-full p-7">
+              <h2 className="font-display text-2xl font-semibold text-ink">{m.title}</h2>
+              <p className="mt-1 text-sm text-muted">For: {m.who}</p>
+              <p className="mt-4 text-ink-2">{m.line}</p>
+            </Reveal>
+          ))}
+        </div>
+        <ol className="mt-8 flex flex-wrap items-center gap-2" aria-label="The route to Master Trainer">
+          {["C1 Aware", "C2 Practitioner", "C3 Builder (lead teacher)", "Master Trainer"].map((s, i, all) => (
+            <li key={s} className="flex items-center gap-2">
+              <span className={i === all.length - 1 ? "rounded-pill bg-accent px-4 py-2 font-semibold text-on-accent" : "rounded-pill bg-surface px-4 py-2 text-ink ring-1 ring-line"}>{s}</span>
+              {i < all.length - 1 && <ArrowRight className="size-4 text-muted" aria-hidden />}
+            </li>
+          ))}
+        </ol>
+        <p className="mt-6 text-muted">{MIN_DOSE} Master Trainers are certified by AI Flywheel; partners and institutes deliver the training.</p>
       </Container>
     </section>
   );

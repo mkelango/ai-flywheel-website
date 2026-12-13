@@ -149,7 +149,7 @@ export const CREDENTIAL_MAP: { live: string; becomes: string; earnedBy: string }
   { live: "L3 DRIVE Implementer", becomes: "C4 Leader · DRIVE Implementer", earnedBy: "Runs a portfolio of turns; Expansion Checklist" },
   { live: "L3 CORE Governance Specialist", becomes: "C4 Leader · CORE Governance Lead", earnedBy: "Governance Quick Scan; Accountability Register" },
   { live: "L4 AI Flywheel Strategist", becomes: "C5 Architect · AI Flywheel Strategist", earnedBy: "Handoff Map; a lifted binding constraint; panel" },
-  { live: "Certified Trainer · ATO", becomes: "Knowledge Partner (outside the levels)", earnedBy: "C4 or above plus train-the-trainer; 15 to 25% revenue share (Ed 1.1)" },
+  { live: "Certified Trainer · ATO", becomes: "Knowledge Partner (outside the levels)", earnedBy: "C4 or above plus train-the-trainer; a revenue share set in the agreement" },
 ];
 
 /* -------------------------------------------------------------- Batches */

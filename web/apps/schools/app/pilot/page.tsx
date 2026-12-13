@@ -18,9 +18,9 @@ export default function PilotPage() {
     <>
       <PageHero
         crumbs={[{ label: "Home", href: "/" }, { label: "Pilot" }]}
-        eyebrow="Pilot one grade band"
+        eyebrow="Step 3 of 6 · Pilot one grade band"
         title="An AI pilot programme for schools: one term, one band."
-        intro="Our AI pilot programme for schools is the easiest way to start: one class band, one term, one teacher trained to Aware (C1). See what your children make, then decide."
+        intro="After the free check and a demo lesson, the pilot is the easy next step: one grade band, such as Classes 3–5, for one term, with a teacher trained to Aware (C1). See the work and the report, then decide."
         actions={
           <>
             <Button href="/demo">Book a school demo</Button>
@@ -69,7 +69,7 @@ export default function PilotPage() {
 
       <section className="bg-surface-2/60 py-16 md:py-24">
         <Container className="grid gap-10 lg:grid-cols-[0.8fr_1.2fr]">
-          <SectionHead eyebrow="How it runs" title="Simple for your timetable." line="Safety rules are the same as the full programme: no AI accounts for Classes 3–5." />
+          <SectionHead eyebrow="How it runs" title="Simple for your timetable." line="Safety rules are the same as the full programme: no AI accounts for Classes 1–5." />
           <Timeline items={PILOT_STEPS.map((s) => ({ when: s.when, title: s.what }))} />
         </Container>
       </section>

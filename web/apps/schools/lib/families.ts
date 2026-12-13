@@ -212,7 +212,7 @@ export const MISSION_TOPICS: { slug: MissionTopicSlug; label: string; ta: string
     label: "Districts and progress",
     ta: "மாவட்ட முன்னேற்றம்",
     title: "District AI literacy progress, by level and stage.",
-    intro: "District AI literacy progress is reported by what teachers can do and what children made, not by enrolments.",
+    intro: "District AI literacy progress is reported as practitioners and builders, by stage, by district, each quarter: not enrolments, and a number that can fall.",
     description: "How Mission districts report progress: teachers by level (C1–C3) and children’s work by stage, not enrolment counts.",
   },
   {
@@ -229,8 +229,8 @@ export const getMissionTopic = (slug: string) => MISSION_TOPICS.find((t) => t.sl
 
 export const MISSION_DELIVERY = [
   { title: "Tamil-first lessons", ta: "தமிழில் முதலில்", line: "Written in Tamil for Classes 3–8, not translated after." },
-  { title: "Offline-first kits", ta: "இணையம் இல்லாமலும்", line: "Printed cards and worksheets for Classes 3–5. A local offline hub for each school cluster." },
-  { title: "Teacher training, free", ta: "ஆசிரியர் பயிற்சி", line: "Every Mission teacher reaches Aware (C1), self-paced, in Tamil." },
+  { title: "Offline-first kits", ta: "இணையம் இல்லாமலும்", line: "Printed cards for Classes 1–5. Spark Labs in cluster schools; a Mobile Flywheel Van for the rest (coming 2028–29)." },
+  { title: "Teachers first", ta: "ஆசிரியர் பயிற்சி", line: "Master Trainers in state institutes; every teacher to Aware (C1), then a cohort to Practitioner (C2), in Tamil." },
 ];
 
 export const MISSION_PARTNERS = ["School Education Department", "Samagra Shiksha", "District education offices", "Teacher training institutes (DIETs)"];
@@ -245,7 +245,7 @@ export const PROGRESS_MOCK = [
 export const PATRON_SPLIT = [
   { label: "Printed kits and robot sets", share: 35 },
   { label: "Teacher training and coaching", share: 30 },
-  { label: "Offline hubs for school clusters", share: 20 },
+  { label: "Spark Labs and Flywheel Edge for school clusters", share: 20 },
   { label: "Reporting and independent checks", share: 15 },
 ];
 

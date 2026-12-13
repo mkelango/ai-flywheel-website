@@ -1,6 +1,6 @@
 /**
  * Content for AI Flywheel at Schools (aiflywheel.in/schools), taken from Website Strategy 2.0, section 03.
- * Programme names and price bands are from Ed 1.1; class bands and activities are a proposal.
+ * Programme names are from Ed 1.1; prices are Indicative rupee bands (excl. GST); class bands and activities are a proposal.
  */
 
 export { KIDS, WHATSAPP_URL } from "./contact";
@@ -49,7 +49,7 @@ export const PROGRAMMES: Programme[] = [
     },
     aiUse: "Unplugged. No AI accounts.",
     time: "About 20 sessions a year",
-    price: [1500, 2000],
+    price: [2000, 3000],
     tint: "#FFE39A",
     terms: [
       { term: "Term 1", make: "A pattern book of shapes and colours found around school" },
@@ -112,7 +112,7 @@ export const PROGRAMMES: Programme[] = [
     aiUse: "Teacher-owned Studio accounts.",
     levels: "Aware (C1) → Practitioner (C2)",
     time: "1–2 periods a week",
-    price: [2500, 3500],
+    price: [3000, 4500],
     tint: "#FBDDEA",
     terms: [
       { term: "Term 1", make: "A class dataset and a simple image classifier that sorts leaves or litter" },
@@ -144,7 +144,7 @@ export const PROGRAMMES: Programme[] = [
     aiUse: "Teacher-owned accounts until 18.",
     levels: "Practitioner (C2) → Builder (C3), school version",
     time: "Club + a capstone DRIVE turn",
-    price: [3000, 4000],
+    price: [3000, 4500],
     tint: "#D3EEEC",
     terms: [
       { term: "Term 1", make: "A Tamil–English model test, written up like a model card" },
@@ -174,7 +174,7 @@ export const PROMISES = [
 ];
 
 export const SAFETY = [
-  { title: "No AI accounts for Classes 3–5", line: "Teachers demonstrate. Children make things offline." },
+  { title: "No AI accounts for Classes 1–5", line: "Teachers demonstrate. Children make things offline." },
   { title: "Teacher-owned accounts for older students", line: "Until they turn 18." },
   { title: "Parents’ consent first", line: "Verified, before any child’s data is collected." },
   { title: "Data stays in India", line: "Children’s data is never used to train AI models." },
@@ -183,22 +183,16 @@ export const SAFETY = [
 ];
 
 export const PARTNERSHIP = [
-  { icon: "book", title: "Curriculum and lesson kits", line: "For every class band" },
-  { icon: "cap", title: "Teacher training", line: "To Practitioner (C2); C1 free for all" },
-  { icon: "report", title: "Assessments and a school report", line: "Termly, by class, level and stage" },
+  { icon: "book", title: "Curriculum and lesson kits", line: "Classes 1–12, in Tamil and English" },
+  { icon: "cap", title: "Certified teachers", line: "C1 free for all, C2 included, a lead at C3" },
+  { icon: "report", title: "A termly report", line: "By class, level and stage" },
   { icon: "trophy", title: "Flywheel Day and the Challenge", line: "One school day, one inter-school event" },
-  { icon: "heart", title: "A parent pack", line: "And one parent session a year" },
-  { icon: "lab", title: "Optional Spark Lab", line: "Starter, Standard or Advanced" },
+  { icon: "heart", title: "Safety, consent and a parent pack", line: "Consent first; one parent session a year" },
+  { icon: "lab", title: "Spark Lab, then Builders Lab", line: "Build, or Lab-as-a-Service" },
 ] as const;
 
-export const JOURNEY = [
-  { n: 1, title: "School Flywheel Check", line: "A 15-minute online check for leaders, with an instant report.", href: "/check", cta: "Take the check" },
-  { n: 2, title: "Demo", line: "On site or online. A sample lesson with your own students.", href: "/demo", cta: "Book a demo" },
-  { n: 3, title: "Pilot one grade band", line: "One term, one band, with a teacher trained to Aware (C1).", href: "/pilot", cta: "Ask about a pilot" },
-  { n: 4, title: "Annual partnership", line: "All bands, teachers to Practitioner (C2), events and a school report.", href: "/partnership", cta: "What’s included" },
-  { n: 5, title: "Spark Lab", line: "Add a lab: Starter, Standard or Advanced.", href: "/lab", cta: "See lab tiers" },
-  { n: 6, title: "AI Flywheel School mark", line: "Aware, Practitioner, then Builder. Renewed every year.", href: "/mark", cta: "See the criteria" },
-];
+/** The school motion (same steps as MOTION in lib/ecosystem.ts). */
+export { MOTION as JOURNEY } from "./ecosystem";
 
 export const MARK = [
   { level: "Aware", items: ["All teachers at Aware (C1)", "The programme running in at least one class band"] },
@@ -206,36 +200,27 @@ export const MARK = [
   { level: "Builder", items: ["A Spark Lab", "A quarter of teachers at Builder (C3)", "A Builders Club capstone showcase"] },
 ];
 
+/** The school lab ladder (Indicative, excl. GST). Build is one-time; Lab-as-a-Service is a yearly fee over 3–5 years. */
 export const LAB_TIERS = [
   {
-    key: "starter",
-    name: "Starter",
-    price: "₹1–2 lakh",
-    classes: "Classes 1–5",
-    line: "Unplugged kits, floor robots and a teacher screen.",
-    kit: ["Floor robots and path mats", "Picture and pattern card sets", "One teacher device and projector link", "Printed lesson kits"],
-    studio: "Teacher-led demos only",
-    offline: false,
-  },
-  {
-    key: "standard",
-    name: "Standard",
-    price: "₹3–6 lakh",
+    key: "spark",
+    name: "Spark Lab",
+    price: "₹1–6 lakh",
+    laas: "₹0.4–1.8 lakh a year",
     classes: "Classes 1–8",
-    line: "Block-coded robots, sensors and shared devices.",
-    kit: ["Everything in Starter", "Block-coded robot kits and sensors", "Shared student devices (teacher-owned accounts)", "An offline hub for low-connectivity days"],
-    studio: "Generative and Model Studio, school version (FY28); teacher demos until then",
-    offline: true,
+    line: "Flywheel Edge S, junior kits and 8–20 shared stations. Starter, Standard or Advanced.",
+    build: [100000, 600000] as [number, number],
+    service: [40000, 180000] as [number, number],
   },
   {
-    key: "advanced",
-    name: "Advanced",
+    key: "builders",
+    name: "Builders Lab",
     price: "₹8–25 lakh",
-    classes: "Classes 1–12",
-    line: "Robotics, simulation and a Builders Club space.",
-    kit: ["Everything in Standard", "Robot arms and mobile robots", "Simulation-ready workstations", "Capstone and showcase corner"],
-    studio: "Agentic Studio from Feb 2027; Model, Generative and Robotic Studio in FY28",
-    offline: true,
+    laas: "₹2.5–7 lakh a year",
+    classes: "Classes 9–12, ITI",
+    line: "Flywheel Edge B, all four kits, a robot arm and an agent bench with a kill switch.",
+    build: [800000, 2500000] as [number, number],
+    service: [250000, 700000] as [number, number],
   },
 ];
 

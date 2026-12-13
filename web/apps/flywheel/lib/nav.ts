@@ -2,7 +2,7 @@ import type { NavItem, HeaderCta } from "@flywheel/ui/components/SiteHeader";
 import type { FooterColumn } from "@flywheel/ui/components/SiteFooter";
 import { siteHref } from "@flywheel/ui/sites";
 
-/** Main menu: six items, Programmes first (Website Strategy 2.0, pp. 16–17). */
+/** Main menu: six items, Programmes first (Website Strategy 2.0, pp. 16–17); Ecosystem replaces Framework & Research. */
 export const NAV: NavItem[] = [
   {
     label: "Programmes",
@@ -73,12 +73,12 @@ export const NAV: NavItem[] = [
         ],
       },
       {
-        title: "Campus Labs",
+        title: "Campus Studio Labs",
         links: [
-          { label: "Agentic Lab", href: "/campus-labs/agentic", color: "#D98B0B" },
-          { label: "Model Lab", href: "/campus-labs/model", color: "#3B4BA8" },
-          { label: "Generative Lab", href: "/campus-labs/generative", color: "#B8306F" },
-          { label: "Robotic Lab", href: "/campus-labs/robotic", color: "#13827F" },
+          { label: "Agentic Studio Lab", href: "/campus-labs/agentic", color: "#D98B0B" },
+          { label: "Model Studio Lab", href: "/campus-labs/model", color: "#3B4BA8" },
+          { label: "Generative Studio Lab", href: "/campus-labs/generative", color: "#B8306F" },
+          { label: "Robotic Studio Lab", href: "/campus-labs/robotic", color: "#13827F" },
           { label: "Compare labs", href: "/campus-labs" },
         ],
       },
@@ -195,38 +195,55 @@ export const NAV: NavItem[] = [
     },
   },
   {
-    label: "Framework & Research",
-    href: "/framework",
+    label: "Ecosystem",
+    href: "/ecosystem",
     columns: [
       {
-        title: "The framework",
+        title: "The Spine",
         links: [
-          { label: "The AI Flywheel at a glance", href: "/framework" },
-          { label: "Four stages", href: "/framework/stages" },
-          { label: "DRIVE: the method", href: "/framework/drive" },
-          { label: "CORE: the governance", href: "/framework/core" },
-          { label: "Learning framework C1 to C5", href: "/framework/levels" },
-          { label: "Toolkit (28 tools)", href: "/framework/toolkit" },
+          { label: "The AI Flywheel framework", href: "/framework" },
+          { label: "Learning levels, C1 to C5", href: "/framework/levels" },
+          { label: "Certifications", href: "/certifications" },
+          { label: "Books", href: "/books" },
+          { label: "Research report", href: "/research/report" },
+          { label: "Insights", href: "/insights" },
+          { label: "Glossary", href: "/glossary" },
         ],
       },
       {
-        title: "Books and research",
+        title: "The Machine",
         links: [
-          { label: "The AI Flywheel (book)", href: "/books" },
-          { label: "The four Studio Playbooks", href: "/books" },
-          { label: "State of AI Implementation", href: "/research/report" },
-          { label: "Insights", href: "/insights" },
-          { label: "Glossary", href: "/glossary" },
-          { label: "Inevitable Summit · Feb 2027", href: "/summit" },
+          { label: "Flywheel Edge and kits", desc: "Offline-first · from 2027", href: "/ecosystem/machines" },
+          { label: "Labs", desc: "Spark to Centre of Excellence", href: "/ecosystem/labs" },
+          { label: "AI Flywheel Studio", desc: "Where learners build", href: siteHref("studio", "/") },
+          { label: "School & Campus Manager", href: "/ecosystem/manager" },
+        ],
+      },
+      {
+        title: "The People",
+        links: [
+          { label: "Educators", desc: "Certified Educator C1 to C3", href: "/ecosystem/educators" },
+          { label: "Inclusion", desc: "Tamil, offline, unplugged", href: "/ecosystem/inclusion" },
+          { label: "Community and careers", href: "/ecosystem/community" },
+        ],
+      },
+      {
+        title: "Trust & Trade",
+        links: [
+          { label: "Trust centre", href: "/trust" },
+          { label: "Funding and Lab-as-a-Service", href: "/ecosystem/funding" },
+          { label: "The Flywheel Compact", href: "/ecosystem/compact" },
+          { label: "Partner programme", href: "/partner-program" },
+          { label: "Measurement", href: "/ecosystem/measurement" },
         ],
       },
     ],
     featured: {
-      eyebrow: "Free · 8 questions",
-      title: "Flywheel Check",
-      text: "See your level in each stage, and the programme that fits.",
-      href: "/check",
-      cta: "Start the Check",
+      eyebrow: "Partner programme · Feb 2027",
+      title: "Become a Flywheel partner",
+      text: "Deliver the ecosystem to schools, campuses and states in your region.",
+      href: "/partner-program",
+      cta: "See the programme",
     },
   },
   {
@@ -240,13 +257,16 @@ export const NAV: NavItem[] = [
           { label: "M. K. Elango", href: "/about#elango" },
           { label: "Mission 2047", href: "/mission-2047" },
           { label: "Inevitra Advisory", href: "/about#inevitra" },
+          { label: "Inevitable Summit · Feb 2027", href: "/summit" },
         ],
       },
       {
         title: "Work with us",
         links: [
           { label: "Knowledge Partners", href: "/partners/knowledge" },
-          { label: "Campus and industry partners", href: "/partners" },
+          { label: "Find a partner", href: "/partners" },
+          { label: "Partner programme", href: "/partner-program" },
+          { label: "For employers", href: "/employers" },
           { label: "Careers", href: "/careers" },
           { label: "Investors", href: "/investors" },
           { label: "Newsroom", href: "/news" },
@@ -281,12 +301,15 @@ export const FOOTER: FooterColumn[] = [
       { label: "Business", href: "/business" },
       { label: "Government", href: "/government" },
       { label: "Flywheel Check", href: "/business/check" },
+      { label: "Partner programme", href: "/partner-program" },
+      { label: "For employers", href: "/employers" },
       { label: "Case studies", href: "/case-studies" },
     ],
   },
   {
-    title: "Framework",
+    title: "Ecosystem",
     links: [
+      { label: "The ecosystem", href: "/ecosystem" },
       { label: "The AI Flywheel", href: "/framework" },
       { label: "Books", href: "/books" },
       { label: "Research", href: "/research/report" },

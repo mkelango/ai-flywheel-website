@@ -59,7 +59,7 @@ export default async function TaProgrammePage({ params }: Props) {
             <p className="eyebrow !text-ink-2">கட்டண வரம்பு</p>
             <p className="mt-2 font-display text-4xl font-semibold text-ink">{band(p.price)}</p>
             <p className="mt-1 text-ink-2">
-              ஒரு மாணவருக்கு, ஆண்டுக்கு <TaStatus status="Ed 1.1" />
+              ஒரு மாணவருக்கு, ஆண்டுக்கு <TaStatus status="Indicative" />
             </p>
             <div className="mt-6 flex flex-wrap gap-2">
               {STAGE_META.map((s) => (

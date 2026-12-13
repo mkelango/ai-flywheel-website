@@ -21,14 +21,6 @@ export const ANSWERS: Record<string, { title: string; items: QA[] }> = {
       { q: "Can my employer sponsor the course?", a: "Yes. Every paid programme comes with a ready-made letter asking your employer to sponsor you, and a GST invoice in your name or your employer's. If you pay yourself, EMI is available. All prices are in rupees and exclude GST." },
     ],
   },
-  "/higher-education": {
-    title: "What colleges ask.",
-    items: [
-      { q: "How can a college partner with AI Flywheel?", a: "Start with one department. A campus consultation with leadership and IQAC comes first, then a pilot of one credit course and one faculty batch. Next, the college signs one annual MoU for courses, faculty, challenges and reporting, and opens Campus Labs when ready." },
-      { q: "What do colleges get from a campus partnership?", a: "One annual MoU covers credit courses mapped to C2 and C3, faculty development to C1, C2 and C3, four Campus Labs (Agentic, Model, Generative and Robotic), inter-college challenges and outcome reporting. Tiers are Associate, Partner and Centre of Excellence (Proposed); fees are quoted per campus." },
-      { q: "How are student outcomes reported?", a: "By level and stage, never by enrolments. Reports show how many students and faculty hold each level, C1 to C5, in each AI stage, for accreditation and placement. Every level rests on an artefact from real work and one check taken without AI." },
-    ],
-  },
   "/business": {
     title: "What companies ask.",
     items: [
@@ -128,14 +120,6 @@ export const ANSWERS: Record<string, { title: string; items: QA[] }> = {
     items: [
       { q: "What can I learn about AI for free?", a: "The whole C1 Foundation course: about 6 hours on the four stages of AI, DRIVE, CORE and where AI fails. Free resources also include the Flywheel Check, the glossary, a 30-day technical literacy path, a Success-Definition One-Pager, a Data-Readiness Checklist and a sample gate log." },
       { q: "Is the free course in Tamil?", a: "Yes. AI Flywheel Foundation (C1) is free in both English and Tamil, self-paced, with no card needed. If you want the C1 Aware credential, the proctored quiz taken without AI is optional and priced at ₹499 (Proposed)." },
-    ],
-  },
-  "/campus-labs": {
-    title: "What colleges ask about labs.",
-    items: [
-      { q: "What does an AI lab for a college include?", a: "Each Campus Lab is a room that runs one AI Flywheel studio, its life cycle and its playbook. The Agentic Lab runs Agentic Studio (ADLC), the Model Lab runs Model Studio (MDLC), the Generative Lab runs Generative Studio (GDLC) and the Robotic Lab adds hardware (RDLC)." },
-      { q: "How much does a Campus Lab cost?", a: "Set-up is quoted per campus, because rooms, departments and hardware differ; the Robotic Lab adds robot hardware to its studio. Labs sit inside the annual Campus Partnership MoU, and all prices are in rupees, excluding GST." },
-      { q: "Which lab suits our departments?", a: "Agentic suits CS, IT, MCA and management. Model suits data science and AI. Generative suits media, design, journalism, commerce and marketing. Robotic suits mechanical, ECE and mechatronics, plus ITIs and polytechnics. Agentic opens in February 2027; the others in FY28." },
     ],
   },
   "/faculty": {
@@ -252,11 +236,29 @@ export const ANSWERS: Record<string, { title: string; items: QA[] }> = {
       { q: "How does AI Flywheel handle my data under the DPDP Act?", a: "The site is built for India's Digital Personal Data Protection Act, 2023. Forms ask only for what the next step needs, consent is recorded with a timestamp, and you can access, correct or erase your data, or withdraw consent, through the contact page." },
     ],
   },
-  "/campus-partnership": {
-    title: "About the MoU.",
+  "/ecosystem": {
+    title: "What institutions ask about the ecosystem.",
     items: [
-      { q: "What are the partnership tiers?", a: "Three tiers, all Proposed: Associate (one credit course, one faculty batch to C1, annual reporting), Partner (up to a minor, one lab, a campus challenge round) and Centre of Excellence (a full minor, two or more labs, a live dashboard). Fees are quoted per campus." },
-      { q: "What does one MoU cover?", a: "Courses, faculty development, Campus Labs, challenges and outcome reporting, renewed once a year. Students and faculty are reported by level and stage for accreditation and placement, never by enrolments. Partner campuses are named only with written permission." },
+      { q: "What is the AI Flywheel Education Ecosystem?", a: "Everything an institution needs to teach AI, from one partner: twelve layers in four planes. The Spine is the framework, curriculum and credential; the Machine is the appliance, kits, labs and software; the People are certified teachers, access and community; Trust & Trade is governance, finance and partners." },
+      { q: "What is live today, and what is coming?", a: "The framework is live. Curriculum, credentials, educator development, inclusion, community and governance are partly in place. Agentic Studio early access and the partner programme open in February 2027; the Flywheel Edge reference design follows in April to June 2027, the School & Campus Manager in July to September 2027." },
+      { q: "Who is accountable when an institution joins?", a: "One accountable partner, under one MoU and the Flywheel Compact, signed by the institution, the partner and AI Flywheel. The partner installs and supports; AI Flywheel sets the standard and awards every credential. A lab is live only when its teachers are certified and the first credentials are issued." },
+      { q: "Has the C1 to C5 framework been validated?", a: "Not yet. The C1 to C5 framework is proposed and not yet externally validated. We are running a pilot with a defined cohort and a measure fixed in advance, and we will publish the result, including what did not work." },
+    ],
+  },
+  "/ecosystem/labs": {
+    title: "What schools and colleges ask about labs.",
+    items: [
+      { q: "Which lab should a school start with?", a: "Almost no school starts with a Builders Lab. The usual path is a free Flywheel Check and a demo lesson, a one-term pilot in one grade band, then a Spark Lab with the curriculum licence. A Builders Lab follows in year two or three, once results make the case." },
+      { q: "Which Campus Studio Lab should a college open first?", a: "The Agentic Studio Lab, where placement pressure is highest and departments such as CS, IT, MCA and management are largest. Model and Generative Labs follow in year two. The Robotic Lab comes last, for mechanical, ECE and mechatronics departments with an industry project attached." },
+      { q: "How much does an AI lab cost?", a: "Indicative bands, excl. GST: a Spark Lab ₹1–6 lakh to build or ₹0.4–1.8 lakh a year as Lab-as-a-Service; a Builders Lab ₹8–25 lakh or ₹2.5–7 lakh a year; a Campus Studio Lab ₹15–80 lakh or ₹5–22 lakh a year. These are planning targets, confirmed per institution." },
+    ],
+  },
+  "/ecosystem/funding": {
+    title: "What finance committees ask.",
+    items: [
+      { q: "What is Lab-as-a-Service?", a: "One annual fee over a three- to five-year term that covers the kit, refresh, support, the curriculum licence, teacher certification and termly reporting, with buyback at the end. It turns a capital purchase into an operating line, and puts teacher certification inside the fee." },
+      { q: "Can a school use government scheme funds?", a: "Often, yes. We help you map the lab and programme to schemes such as Atal Tinkering Labs, PM SHRI, CBSE skill labs, AICTE NEAT, IndiaAI FutureSkills, state missions or CSR, and prepare the paperwork. Eligibility is decided by each scheme; we claim no empanelment we do not hold." },
+      { q: "How is it invoiced?", a: "In rupees, with GST invoices. You can pay as capital (CAPEX) or as an operating expense (OPEX), with EMI for larger builds, and buyback or trade-in at the end of a term. Every price on these pages is an indicative band, excl. GST, confirmed per institution." },
     ],
   },
 };

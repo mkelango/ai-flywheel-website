@@ -4,7 +4,8 @@ import { Button, Section } from "@flywheel/ui/components/primitives";
 import { siteHref } from "@flywheel/ui/sites";
 import { PageHero } from "@/components/ui";
 import { CardGrid, CtaBand } from "@/components/orgs/blocks";
-import { getLab, LABS } from "@/lib/orgs";
+import { IndicativeTag } from "@/components/partners/bits";
+import { COMMISSIONING_RULE, getLab, LABS } from "@/lib/orgs";
 import { getProgramme } from "@/lib/programmes";
 import { SEO, pageMeta } from "@/lib/seo";
 import { QuickAnswers } from "@/components/QuickAnswers";
@@ -28,7 +29,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   if (!lab) return {};
   return pageMeta(`/campus-labs/${lab.slug}`, {
     title: `${lab.name} · Campus Labs`,
-    description: `The ${lab.name} runs ${lab.runs}, opening ${lab.opens}. Best for ${lab.best}. Students reach ${lab.reach}. Set-up quoted per campus.`,
+    description: `The ${lab.name} runs ${lab.runs}, opening ${lab.opens}. For ${lab.departments}. Students reach ${lab.reach}. Indicative build ${lab.spec.build}, excl. GST.`,
   });
 }
 
@@ -39,7 +40,7 @@ export default async function LabPage({ params }: Props) {
 
   const facts = [
     { t: "Runs", d: lab.runs, href: siteHref("studio", lab.studioPath) },
-    { t: "Best for", d: lab.best },
+    { t: "Departments", d: `${lab.departments}. ${lab.why}` },
     { t: "Students reach", d: `${lab.reach}, through ${lab.lifecycle}.` },
     { t: "Built from", d: lab.book },
   ];
@@ -61,7 +62,7 @@ export default async function LabPage({ params }: Props) {
             )}
           </>
         }
-        intro={`An AI lab for your campus that runs ${lab.runs}. Opens ${lab.opens === "FY28" ? "in FY28, with its studio" : lab.opens}. Set-up is quoted per campus.`}
+        intro={`An AI lab for your campus that runs ${lab.runs}. ${lab.order === "Opens first" ? "The lab most campuses open first, from February 2027" : lab.order === "Opens last" ? "Opens last, in FY28, with an industry-project commitment" : "Opens in FY28, with its studio"}.`}
         crumbs={[{ label: "Home", href: "/" }, { label: "Higher Education", href: "/higher-education" }, { label: "Campus Labs", href: "/campus-labs" }, { label: lab.name }]}
         aside={
           <HeroPhoto
@@ -91,6 +92,30 @@ export default async function LabPage({ params }: Props) {
         <CardGrid items={facts} cols={4} />
       </Section>
 
+      <Section id="spec" eyebrow="Specification" title="The room, the kit and the people." className="border-t border-line">
+        <div className="mb-4">
+          <IndicativeTag />
+        </div>
+        <div className="overflow-hidden rounded-[var(--radius-card)] border border-line bg-surface">
+          <dl className="divide-y divide-line">
+            {[
+              { t: "Area", d: lab.spec.area },
+              { t: "Compute", d: lab.spec.compute },
+              { t: "Distinctive equipment", d: lab.spec.equipment },
+              { t: "Faculty required", d: lab.spec.faculty },
+              { t: "Build", d: `${lab.spec.build}, excl. GST` },
+              { t: "Lab-as-a-Service", d: `${lab.spec.laas} a year, excl. GST, with refresh and support` },
+            ].map((r) => (
+              <div key={r.t} className="grid gap-1 px-5 py-4 sm:grid-cols-12 sm:gap-6">
+                <dt className="font-display text-base font-semibold text-ink sm:col-span-4">{r.t}</dt>
+                <dd className="text-ink-2 sm:col-span-8">{r.d}</dd>
+              </div>
+            ))}
+          </dl>
+        </div>
+        <p className="mt-4 max-w-3xl text-sm text-muted">{COMMISSIONING_RULE}</p>
+      </Section>
+
       <Section id="builds" eyebrow="What students build" title="Evidence for a Builder award." className="border-t border-line">
         <CardGrid items={lab.builds.map((b, i) => ({ t: b, d: `Artefact ${i + 1} of the ${lab.lifecycle} turn.` }))} />
       </Section>
@@ -104,7 +129,7 @@ export default async function LabPage({ params }: Props) {
           },
           {
             q: "Which level do students reach, and what does it cost?",
-            a: `Students reach ${lab.reach} through the ${lab.lifecycle}${prog ? `, matched to the ${prog.title} programme` : ""}. The lab is best for ${lab.best.charAt(0).toLowerCase() + lab.best.slice(1)}, and opens ${lab.opens === "FY28" ? "in FY28" : `in ${lab.opens}`}. Set-up is quoted per campus, in rupees, excluding GST.`,
+            a: `Students reach ${lab.reach} through the ${lab.lifecycle}${prog ? `, matched to the ${prog.title} programme` : ""}. The lab suits ${lab.departments} and opens ${lab.opens === "FY28" ? "in FY28" : `in ${lab.opens}`}. Indicatively it costs ${lab.spec.build} to build, or ${lab.spec.laas} a year as Lab-as-a-Service, in rupees, excluding GST.`,
           },
         ]}
       />

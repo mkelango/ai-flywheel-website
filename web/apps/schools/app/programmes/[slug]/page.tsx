@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { ArrowRight, Clock, ShieldCheck, GraduationCap, ClipboardCheck, PencilLine } from "lucide-react";
-import { Button, Container, StatusTag } from "@flywheel/ui/components/primitives";
+import { Button, Container } from "@flywheel/ui/components/primitives";
 import { siteHref } from "@flywheel/ui/sites";
 import { Reveal } from "@flywheel/ui/components/interactive";
 import { DemoBand, JsonLd, PageHero, SCHOOLS_ORG, SectionHead, StageBadge } from "@/components/blocks";
@@ -10,6 +10,7 @@ import { PROGRAMMES, STAGE_META, band, getProgramme } from "@/lib/data";
 import { QuickAnswers, RelatedLinks } from "@/components/seo";
 import { ANSWERS } from "@/lib/answers";
 import { SITE, pageMeta } from "@/lib/seo";
+import { Tag } from "@/components/Tag";
 
 /** H1, lead line and age range per band, so both "Class 4" and "age 9" searches match. */
 const HEAD: Record<string, { h1: string; lead: string; ages: string; aud: string }> = {
@@ -58,7 +59,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { slug } = await params;
   const p = getProgramme(slug);
   if (!p) return {};
-  return pageMeta(`/programmes/${p.slug}`, { title: `${p.name}, ${p.classes}`, description: `${p.line} ${p.time}. ${band(p.price)} per student a year (Ed 1.1 band, excl. GST).` });
+  return pageMeta(`/programmes/${p.slug}`, { title: `${p.name}, ${p.classes}`, description: `${p.line} ${p.time}. ${band(p.price)} per student a year (Indicative, excl. GST).` });
 }
 
 export default async function ProgrammePage({ params }: Props) {
@@ -103,7 +104,7 @@ export default async function ProgrammePage({ params }: Props) {
         maxPrice: p.price[1],
         unitText: "per student a year",
         valueAddedTaxIncluded: false,
-        description: "Ed 1.1 price band, excl. GST. Quoted per school.",
+        description: "Indicative price band, excl. GST. Quoted per school.",
       },
     },
   };
@@ -129,7 +130,7 @@ export default async function ProgrammePage({ params }: Props) {
             <p className="eyebrow !text-ink-2">Price band</p>
             <p className="mt-2 font-display text-4xl font-semibold text-ink">{band(p.price)}</p>
             <p className="mt-1 text-ink-2">
-              per student a year <StatusTag status="Ed 1.1" />
+              per student a year <Tag>Indicative</Tag>
             </p>
             <div className="mt-6 flex flex-wrap gap-2">
               {STAGE_META.map((s) => (

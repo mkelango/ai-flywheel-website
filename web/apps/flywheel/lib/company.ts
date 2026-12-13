@@ -101,7 +101,7 @@ export const KNOWLEDGE_PARTNER = {
     { t: "Teach the method", d: "DRIVE, CORE and the life cycle, from the books, not your own slides alone." },
   ],
   offer: [
-    { t: "15 to 25% revenue share", d: "On the cohorts you lead.", status: "Ed 1.1" as const },
+    { t: "A revenue share", d: "On the cohorts you lead, set in your agreement.", status: "Ed 1.1" as const },
     { t: "Listed on our site", d: "A partner profile, linked from the programmes you teach." },
     { t: "Course materials", d: "Syllabus, gate templates and assessment rubrics." },
   ],

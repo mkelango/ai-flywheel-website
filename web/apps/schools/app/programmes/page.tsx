@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { ArrowRight, CalendarDays, Trophy, PartyPopper } from "lucide-react";
-import { Button, Container, StatusTag } from "@flywheel/ui/components/primitives";
+import { Button, Container } from "@flywheel/ui/components/primitives";
 import { Reveal } from "@flywheel/ui/components/interactive";
 import { DemoBand, JsonLd, PageHero, SectionHead, StageBadge } from "@/components/blocks";
 import { FloatEyebrow, HeroPhoto } from "@/components/photos";
@@ -9,6 +9,7 @@ import { QuickAnswers, RelatedLinks } from "@/components/seo";
 import { ANSWERS } from "@/lib/answers";
 import { SITE, pageMeta } from "@/lib/seo";
 import { BOARDS, PROGRAMMES, STAGE_META, band } from "@/lib/data";
+import { Tag } from "@/components/Tag";
 
 export const metadata: Metadata = pageMeta("/programmes");
 
@@ -100,7 +101,7 @@ export default function ProgrammesPage() {
                   <div className="border-l border-line p-5">
                     <span className="block font-semibold text-ink">{band(p.price)}</span>
                     <span className="mt-1 inline-block">
-                      <StatusTag status="Ed 1.1" />
+                      <Tag>Indicative</Tag>
                     </span>
                     <span className="mt-3 block text-sm text-muted">{p.aiUse}</span>
                   </div>
@@ -117,7 +118,7 @@ export default function ProgrammesPage() {
                   <p className="font-mono text-xs uppercase tracking-widest text-ink-2">{p.classes}</p>
                   <p className="mt-1 font-display text-2xl font-semibold text-ink">{p.name}</p>
                   <p className="mt-2 text-ink-2">
-                    <span className="font-semibold text-ink">{band(p.price)}</span> a year <StatusTag status="Ed 1.1" />
+                    <span className="font-semibold text-ink">{band(p.price)}</span> a year <Tag>Indicative</Tag>
                   </p>
                 </div>
                 <ul className="divide-y divide-line">
@@ -134,7 +135,7 @@ export default function ProgrammesPage() {
               </Link>
             ))}
           </div>
-          <p className="mt-4 text-sm text-muted">Programme names and price bands are from Ed 1.1. Class bands and activities are a proposal, confirmed with each school.</p>
+          <p className="mt-4 text-sm text-muted">Prices are Indicative rupee bands per student a year, excl. GST. Class bands and activities are a proposal, confirmed with each school.</p>
         </Container>
       </section>
 

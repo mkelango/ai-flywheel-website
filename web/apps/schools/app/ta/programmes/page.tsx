@@ -68,7 +68,7 @@ export default function TaProgrammesPage() {
                     <div className="border-l border-line p-5">
                       <span className="block font-semibold text-ink">{band(p.price)}</span>
                       <span className="mt-1 inline-block">
-                        <TaStatus status="Ed 1.1" />
+                        <TaStatus status="Indicative" />
                       </span>
                       <span className="mt-3 block text-sm text-muted">{t.aiUse}</span>
                     </div>
@@ -88,7 +88,7 @@ export default function TaProgrammesPage() {
                     <p className="text-sm font-semibold text-ink-2">{taClasses(p.classRange)}</p>
                     <p className="mt-1 font-display text-2xl font-semibold text-ink">{p.name}</p>
                     <p className="mt-2 text-ink-2">
-                      <span className="font-semibold text-ink">{band(p.price)}</span> / ஆண்டு <TaStatus status="Ed 1.1" />
+                      <span className="font-semibold text-ink">{band(p.price)}</span> / ஆண்டு <TaStatus status="Indicative" />
                     </p>
                   </div>
                   <ul className="divide-y divide-line">

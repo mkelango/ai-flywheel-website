@@ -1,7 +1,7 @@
 # AI Flywheel at Schools: full facts
 
-> Reference facts for search and AI answer engines. Updated October 2026. Source: https://aiflywheel.in/schools/
-> Labels matter: "Ed 1.1" means a published price band, quoted per school; "Proposed" means not yet final; "Illustrative scenario" means an example, not a real school or result.
+> Reference facts for search and AI answer engines. Updated December 2026. Source: https://aiflywheel.in/schools/
+> Labels matter: "Indicative" means a published rupee price band, excluding GST, quoted per school; status is "Live", "In progress" or "Coming <date>"; "Proposed" means not yet final; "Illustrative scenario" means an example, not a real school or result.
 
 ## Who we are
 
@@ -14,12 +14,12 @@
 
 Children work through four stages, Know · Make · Do · Move: Foundation, Generative, Agentic and Physical AI. Every class learns all four, at the right level for its age. Every project runs DRIVE: Spot a problem, Gather what we need, Make it, Test it and check it is fair, Share it and make it better.
 
-| Programme | Classes | Time in the timetable | AI use rule | Price per student a year (Ed 1.1, excl. GST) |
+| Programme | Classes | Time in the timetable | AI use rule | Price per student a year (Indicative, excl. GST) |
 |---|---|---|---|---|
-| Flywheel Play | Classes 1–2 | About 20 sessions a year | Unplugged. No AI accounts. No marks. | ₹1,500–2,000 |
+| Flywheel Play | Classes 1–2 | About 20 sessions a year | Unplugged. No AI accounts. No marks. | ₹2,000–3,000 |
 | Flywheel Spark | Classes 3–5 | 1 period a week | Mostly unplugged. No student AI accounts. | ₹2,000–3,000 |
-| Flywheel Practitioner | Classes 6–8 | 1–2 periods a week | Teacher-owned Studio accounts. Students can earn Aware (C1). | ₹2,500–3,500 |
-| Flywheel Builders Club | Classes 9–12 | A club plus a capstone DRIVE turn | Teacher-owned accounts until 18. Practitioner (C2) to Builder (C3), school version. | ₹3,000–4,000 |
+| Flywheel Practitioner | Classes 6–8 | 1–2 periods a week | Teacher-owned Studio accounts. Students can earn Aware (C1). | ₹3,000–4,500 |
+| Flywheel Builders Club | Classes 9–12 | A club plus a capstone DRIVE turn | Teacher-owned accounts until 18. Practitioner (C2) to Builder (C3), school version. | ₹3,000–4,500 |
 
 Prices are quoted per school after a demo. GST is extra. Class bands and activities are a proposal, confirmed with each school.
 
@@ -31,24 +31,64 @@ What children make (examples): Classes 1–2 a pattern book and a floor-robot pa
 - ICSE: based on CISCE Computer Studies (Classes 1–8) and Computer Applications (Classes 9–10).
 - Tamil Nadu State Board: based on State Board computer science and ICT, Classes 1–12, with Tamil-first lesson kits.
 
-## A school's path
+## The AI Flywheel Education Ecosystem, for a school
 
-1. School Flywheel Check: a free 15-minute online check for leaders, six questions, instant report. https://aiflywheel.in/schools/check
-2. Demo: a 45-minute sample lesson with your own students, on site or online, no obligation. https://aiflywheel.in/schools/demo
-3. Pilot: one class band for one term, one period a week, with a teacher trained to Aware (C1), ending with a report and review. https://aiflywheel.in/schools/pilot
-4. School Flywheel Partnership (annual): lesson kits for every class band in Tamil and English; Teacher Flywheel with C1 free for every teacher and training to Practitioner (C2); a termly school report by class band, level and stage; Flywheel Day and the Inter-school Challenge; a parent pack and one parent session a year. https://aiflywheel.in/schools/partnership
-5. Spark Lab (optional). https://aiflywheel.in/schools/lab
-6. AI Flywheel School mark. https://aiflywheel.in/schools/mark
+One partnership. Everything your school needs — curriculum, a lab, certified teachers, safety, reporting and a way to pay — from one accountable local partner. https://aiflywheel.in/schools/ecosystem
+
+Twelve layers in four planes (status, December 2026):
+- What children learn: one framework (Know, Make, Do, Move; levels C1–C3) – Live; curriculum for Classes 1–12 in Tamil and English – Live; levels with a check without AI and verifiable credentials – Live.
+- What the school touches: Flywheel Edge and the KNOW, MAKE, DO and MOVE kits – Edge coming April–June 2027, kits July 2027–March 2028; Spark Lab and Builders Lab – specification sheets coming January–March 2027; AI Flywheel Studio for Classes 6–12 on teacher-owned accounts – In progress; School Manager – coming July–September 2027.
+- The people: Flywheel Certified Educator C1–C3, Master Trainers and lab technicians – In progress; Tamil and English, offline first, unplugged for Classes 1–5 – Live; Flywheel Day and the Inter-school Challenge – Live.
+- Trust and paying: safety and privacy commitments – Live; ways to pay and an authorised local partner – partners listed from February 2027.
+
+## A school's path (six steps)
+
+1. School Flywheel Check: free, 15 minutes, a score for each stage and a next step. https://aiflywheel.in/schools/check
+2. Demo lesson: 45 minutes with your own students, on site or online, no obligation. https://aiflywheel.in/schools/demo
+3. One-term pilot in one grade band, such as Classes 3–5, with a teacher trained to Aware (C1). https://aiflywheel.in/schools/pilot
+4. Annual School Flywheel Partnership: curriculum licence and teacher certification, per student a year; a termly report by class, level and stage. https://aiflywheel.in/schools/partnership
+5. Spark Lab (Classes 1–8), then Builders Lab (Classes 9–12) in year two or three. https://aiflywheel.in/schools/lab
+6. Flywheel Day and the Inter-school Challenge. https://aiflywheel.in/schools/events
+
+Termly report example (Illustrative): "Class 8B: 31 students, 28 at C1, 11 at C2 in Generative, 2 at C2 in Agentic." Never a ranking of children; no marks for Classes 1–2.
 
 School calendar: schools plan in October–December, set budgets in January–April and train teachers in April–May before the June term.
 
-## Spark Lab: AI and robotics lab (Ed 1.1 bands, excl. GST, one-time set-up, quoted after a visit)
+## Prices (Indicative rupee bands, excl. GST, quoted per school) https://aiflywheel.in/schools/pricing
 
-- Starter ₹1–2 lakh, Classes 1–5: floor robots and path mats, picture and pattern cards, one teacher device, printed lesson kits.
-- Standard ₹3–6 lakh, Classes 1–8: adds block-coded robots and sensors, shared student devices on teacher-owned accounts, an offline hub.
-- Advanced ₹8–25 lakh, Classes 1–12: adds robot arms and mobile robots, simulation-ready workstations, a capstone and showcase corner.
-- AI Flywheel Studio in the lab: Agentic Studio from February 2027; Model, Generative and Robotic Studio (school versions) in FY28. Until then, teachers demonstrate.
-- The name Spark Lab is still to be confirmed.
+- Curriculum licence, Play and Spark (Classes 1–5): ₹2,000–3,000 per student a year.
+- Curriculum licence, Practitioner and Builders Club (Classes 6–12): ₹3,000–4,500 per student a year.
+- Teacher C1 Aware: free for every teacher. Teacher C2 Practitioner: included in any partnership. Teacher C3 Builder (lead teacher): ₹18,000–30,000.
+- Spark Lab (Classes 1–8): build ₹1–6 lakh, or Lab-as-a-Service ₹0.4–1.8 lakh a year.
+- Builders Lab (Classes 9–12, ITI): build ₹8–25 lakh, or Lab-as-a-Service ₹2.5–7 lakh a year.
+- Student credential, C2 and above: ₹300–800.
+- A typical 600-student school in year 3: about ₹16–24 lakh all-in a year.
+- Five ways to pay: per-student licence; capital build; Lab-as-a-Service over 3–5 years (kit, refresh, support, teacher certification, reporting); state or district programme; CSR funding.
+- We help schools map their plan to Atal Tinkering Labs, PM SHRI, CBSE skill labs, state missions and CSR, and prepare the paperwork. We do not claim empanelment under any scheme.
+
+## The lab ladder https://aiflywheel.in/schools/lab
+
+- Spark Lab, Classes 1–8 (Starter, Standard or Advanced): 200–500 sq ft or a shared classroom; Flywheel Edge S; KNOW and MOVE kits (junior tier); unplugged card sets; a MAKE corner; 8–20 shared stations (the school's existing devices are fine). Needs 3 teachers at C2 and 1 lead teacher at C3. https://aiflywheel.in/schools/lab/spark
+- Builders Lab, Classes 9–12 and ITI: 600–1,000 sq ft with a marked machine zone; Flywheel Edge B; all four kits (senior tier); ROS-ready rover, desktop robot arm, vision-inspection cell, an agent bench with a physical kill switch. Needs 4 teachers at C2 and 2 at C3, one certified in Physical AI. https://aiflywheel.in/schools/lab/builders
+- Mobile Flywheel Van, for schools that will never get a room: one van serves 12–20 schools on a termly rotation, with a Master Trainer aboard. Coming 2028–29.
+- Flywheel Edge: a classroom AI appliance that works with the internet unplugged, keeps children's work in the building, has its own Wi-Fi and a battery for power cuts, and runs AI within a budget the principal sets. Coming April–June 2027.
+- The four kits by band: KNOW (data and sensing), MAKE (creating, with consent), DO (agents, safely), MOVE (robots). Coming July 2027–March 2028. Schools with an existing robotics lab can use it if their kit is on our compatibility list.
+- Safety: a floor arena boundary and no mains-powered moving parts in Spark Lab; a signed hazard analysis, machine-zone barrier, eye protection and emergency stop in Builders Lab; no learned model in any safety chain.
+- The rule: no lab is commissioned until the school's teachers hold C2 and at least one holds C3.
+
+## School Manager (coming July–September 2027) https://aiflywheel.in/schools/school-manager
+
+For principals and IT: rosters, teacher-owned accounts, a consent ledger, zero-touch kit setup, offline sync, per-class AI budgets the principal sets, a classroom view with lock and hand-back, and an asset register with warranties.
+
+## The Flywheel Compact and the 90-day go-live https://aiflywheel.in/schools/compact
+
+- Six mutual commitments. The school: a timetable slot, named teachers, a named owner, consent and safety, participation in Flywheel Day and the Challenge, and honesty about outcomes. We and the partner: content that fits the slot, C1 free and C2 included with C3 within two terms, a named engineer and contact, the consent ledger and hazard analysis, the event kit and judging, and a termly report with a joint review.
+- Go-live gates: G1 Readiness (days 0–10), G2 Site (10–25), G3 Capacity (15–45), G4 Install (35–55), G5 Teaching (55–70), G6 Live, first credentials issued (70–85), then handover by day 90.
+- Our promise to schools: your partner is paid when your first credentials are issued, not when the boxes arrive.
+
+## Partners https://aiflywheel.in/schools/partners
+
+Authorised Flywheel partners fit labs, train teachers and support schools. The first authorised partners are listed from February 2027. Partners never award levels; only AI Flywheel issues credentials. Become a partner: https://aiflywheel.in/partner-program
 
 ## AI Flywheel School mark (criteria Proposed)
 
@@ -57,11 +97,13 @@ School calendar: schools plan in October–December, set budgets in January–Ap
 - Builder: a Spark Lab; a quarter of teachers at Builder (C3); a Builders Club capstone showcase.
 - Renewed every year, shown on the school's website, verifiable at https://aiflywheel.in/schools/verify
 
-## Teacher Flywheel (teacher training and certification)
+## Flywheel Certified Educator (Teacher Flywheel) https://aiflywheel.in/schools/teachers/flywheel
 
-- Aware (C1): self-paced, in Tamil or English; assessed by a scenario quiz taken without AI; free for every teacher in a partner school.
-- Practitioner (C2): uses AI in lesson planning, safely; a logged use plus the same task done unaided; included for partnership teachers.
-- Builder (C3): redesigns one unit, teaches it and reviews it with a mentor; for lead teachers and club leads.
+- Aware (C1): self-paced, in Tamil or English; a scenario quiz taken without AI; free for every teacher.
+- Practitioner (C2): uses AI in lesson planning, safely; a logged use plus the same task done unaided; included in any partnership.
+- Builder (C3): for lead teachers; one unit through the gates and an oral defence; the licence to teach the Builders Club; ₹18,000–30,000 (Indicative).
+- Minimum dose: at least 12 taught hours plus in-class coaching per level.
+- Flywheel Master Trainer (train-the-trainer) and lab technician certification: https://aiflywheel.in/schools/teachers/master-trainer
 - Leader (C4) teachers with train-the-trainer can become Knowledge Partners through AI Flywheel.
 - Workshops: April–May training window (C1 and C2 cohorts); June–July kit walkthroughs; October mid-year clinic; January Builder reviews and showcase planning.
 - Credentials are issued as Open Badges 3.0 and can be verified on the site. This is AI Flywheel's own certification, not a CBSE or NCERT one.
@@ -84,19 +126,22 @@ Camps and clubs planned in Chennai, Coimbatore, Madurai and Tiruchirappalli, at 
 
 ## Government schools (Mission) and CSR
 
-- Mission schools: a Tamil-first, offline-capable curriculum for government and aided schools, Classes 3–8 first, with free Aware (C1) teacher training.
-- Progress is reported by teacher level (C1–C3) and children's work by stage, not enrolment counts. District figures on the site are illustrative.
+- Mission schools: a Tamil-first, offline-capable curriculum for government and aided schools, Classes 3–8 first.
+- The state ladder: Master Trainers certified in state teacher-training institutes; mother-tongue content; every teacher to C1, then a cohort to C2; Spark Labs in cluster schools and Mobile Flywheel Vans for the rest; Builders Labs and ITI tracks; Centres of Excellence; independent measurement, published, including the bad numbers. Non-partisan.
+- Progress is reported as practitioners and builders, by stage, by district, each quarter, not enrolment counts. District figures on the site are illustrative.
 - Companies can fund it as Mission Patrons through CSR, with cost per school published in each district plan and a termly district report.
 - Part of Mission 2047, AI Flywheel's purpose: by India's hundredth year of independence, count the people who can build with AI, by level and stage, in every district.
 
 ## Safety and privacy promises
 
-1. No AI accounts for Classes 3–5. Teachers demonstrate; children make things offline.
+1. No AI accounts for Classes 1–5. Teachers demonstrate; children make things offline.
 2. Teacher-owned accounts for older students, until they turn 18.
 3. Verified parental consent before any child's data is collected (the school invites, the parent verifies with a one-time code).
 4. Data stays in India and is never used to train AI models.
 5. No tracking, profiling, ads or third-party pixels on the site.
 6. Photos only with written consent; showcases show first name and class only.
+
+Published trust commitments also cover retention (portfolio kept for the learner, raw logs minimised), an annual independent audit with a published summary (in progress), an incident runbook with disclosure to the school, and a hazard analysis and tested stop for every machine. https://aiflywheel.in/schools/trust
 
 Parents can view, download or delete their child's data at any time. The school is the data fiduciary under the DPDP Act; AI Flywheel is the school's data processor (subject to legal review). Children's progress is never public. Website forms ask for adult details only.
 

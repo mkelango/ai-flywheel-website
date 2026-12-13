@@ -1,16 +1,15 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { Button, Section } from "@flywheel/ui/components/primitives";
+import { Button, Section, StatusTag } from "@flywheel/ui/components/primitives";
 import { siteHref, SITES } from "@flywheel/ui/sites";
 import { TRUST_PAGES } from "@/lib/company";
 import { PageHero } from "@/components/ui";
 import { CtaBand } from "@/components/research/CtaBand";
+import { EcoTable } from "@/components/ecosystem/EcoTable";
+import { pageMeta } from "@/lib/seo";
+import { TRUST_COMMITMENTS } from "@/lib/ecosystem";
 
-export const metadata: Metadata = {
-  title: "Trust centre",
-  description: "Privacy (DPDP and GDPR), responsible AI, security and data sovereignty at AI Flywheel, in one place.",
-  alternates: { canonical: "/trust" },
-};
+export const metadata: Metadata = pageMeta("/trust");
 
 const FACTS = [
   { t: "Data in India", d: "AWS Mumbai region (Proposed)." },
@@ -38,6 +37,27 @@ export default function TrustPage() {
             </div>
           ))}
         </dl>
+      </Section>
+
+      <Section
+        id="commitments"
+        eyebrow="The trust commitments we publish"
+        title="Ten commitments, in plain words."
+        intro="For every school, college and state in the AI Flywheel Education Ecosystem. Items not yet operating are marked Proposed."
+        className="scroll-mt-20 border-t border-line"
+      >
+        <EcoTable
+          caption="Published trust commitments"
+          columns={["Area", "Our commitment", "Status"]}
+          rows={TRUST_COMMITMENTS.map((c) => [c.area, c.commitment, c.status ? <StatusTag key="s" status={c.status} /> : <span key="s" className="text-xs text-muted">In force</span>])}
+        />
+        <p className="mt-6 text-sm text-muted">
+          These sit inside layer 11 of{" "}
+          <Link href="/ecosystem" className="font-medium text-ink underline decoration-line underline-offset-4 hover:decoration-ink">
+            the AI Flywheel Education Ecosystem
+          </Link>
+          : CORE governance, safety and sovereignty.
+        </p>
       </Section>
 
       <Section eyebrow="The four pages" title="Read the detail." className="border-t border-line">

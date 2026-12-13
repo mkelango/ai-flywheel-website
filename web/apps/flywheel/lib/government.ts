@@ -4,6 +4,27 @@
  * Non-partisan rule (Ed. 1.1): name programmes and departments, never people or parties.
  */
 
+/** What a state needs, in its own words, and what we supply. */
+export const STATE_NEEDS: { need: string; supply: string }[] = [
+  { need: "A mandate arrived and we have no teachers.", supply: "Master Trainers produced inside the state's own teacher-training institutes, so the capacity stays with the state." },
+  { need: "We built labs and cannot say whether they worked.", supply: "Reporting by level and stage, per district, with an index that can go down as well as up." },
+  { need: "Our children do not learn in English.", supply: "Mother tongue first, offline-first, and unplugged where there are no devices." },
+  { need: "We cannot send children's data abroad.", supply: "Processing on an appliance inside the school. Data stays in India and is never used to train models." },
+  { need: "Most of our schools will never get a lab.", supply: "The Mobile Flywheel Van on a cluster rotation, with a Master Trainer aboard." },
+  { need: "We want the capability to stay here.", supply: "Local manufacture, local trainers, an open specification and a published curriculum." },
+];
+
+/** The ladder a state programme climbs, in order. Rung 1 is the gating rung. */
+export const STATE_LADDER: { t: string; d: string }[] = [
+  { t: "Master Trainers in state institutes", d: "The gating rung: nothing else scales until it exists. It takes 9–12 months." },
+  { t: "Mother-tongue content", d: "Without it, the programme misses the schools that need it most." },
+  { t: "Teachers to C1, then a cohort to C2", d: "Capacity before infrastructure, always." },
+  { t: "Spark Labs and Mobile Flywheel Vans", d: "Spark Labs in cluster schools; vans for the rest. Honest about what each school can sustain." },
+  { t: "Builders Labs and ITI tracks", d: "Where the employment outcome lands." },
+  { t: "Campus Centres of Excellence", d: "They produce the next Master Trainers, and the loop closes." },
+  { t: "Independent, published measurement", d: "Including the bad numbers. It is what earns the next contract." },
+];
+
 export type GovOffer = {
   slug: string;
   name: string;
@@ -69,12 +90,13 @@ export const GOV_OFFERS: GovOffer[] = [
     name: "The Economy Program",
     eyebrow: "Government · The Economy Program",
     title: "Count Builders, not enrolments.",
-    line: "State scale: a public count of Builders by stage, in place of enrolment numbers.",
-    description: "The Economy Program: AI capability at state scale, reported as a public count of Builders by stage, such as Builders in Agentic AI in Tamil Nadu.",
+    line: "State scale: a seven-rung ladder, and a public count of practitioners and Builders by stage and district.",
+    description: "The Economy Program: AI capability at state scale, climbed as a seven-rung ladder from Master Trainers to published measurement, and reported by district, level and stage.",
     rows: [
-      { t: "A public count", d: "For example, Builders in Agentic AI in Tamil Nadu." },
-      { t: "By stage and level", d: "People counted on one ladder, C1 to C5, across the four stages." },
+      { t: "A seven-rung ladder", d: "Master Trainers first, then mother-tongue content, teachers, Spark Labs and vans, Builders Labs and ITIs, campus Centres of Excellence, and published measurement." },
+      { t: "A public count", d: "Practitioners and Builders, by stage, by district, this quarter. A number that can fall, and that a department can be held to." },
       { t: "Verified credentials", d: "Each level is evidence-based and can be checked." },
+      { t: "Capped to capacity", d: "Schools per quarter are capped by certified Master Trainers, written into the agreement." },
       { t: "Schools to boardroom", d: "School delivery runs on AI Flywheel at Schools; adults on aiflywheel.in." },
     ],
     link: { href: "/mission-2047", label: "Read Mission 2047" },

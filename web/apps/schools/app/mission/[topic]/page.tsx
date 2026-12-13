@@ -23,7 +23,7 @@ const MISSION_RELATED: Record<MissionTopicSlug, { href: string; label: string }[
   schools: [
     { href: "/mission", label: "AI literacy for government schools" },
     { href: "/programmes/spark", label: "AI for Classes 3 to 5" },
-    { href: "/teachers/flywheel", label: "AI teacher certification C1–C3" },
+    { href: "/teachers/flywheel", label: "Flywheel Certified Educator C1–C3" },
   ],
   progress: [
     { href: "/mission/csr", label: "CSR funding for AI education" },
@@ -33,7 +33,7 @@ const MISSION_RELATED: Record<MissionTopicSlug, { href: string; label: string }[
   csr: [
     { href: "/mission/progress", label: "District AI literacy progress" },
     { href: "/mission/schools", label: "AI curriculum in Tamil, offline" },
-    { href: "/lab", label: "AI lab for schools in Tamil Nadu" },
+    { href: "/lab", label: "The school lab ladder" },
   ],
 };
 
@@ -133,7 +133,7 @@ function Progress() {
           <LayoutDashboard className="size-8 shrink-0 text-ink" aria-hidden />
           <div>
             <p className="font-display text-lg font-semibold text-ink">The public dashboard opens after the first district pilot.</p>
-            <p className="mt-1 text-muted">Until then, here is the format it will use: teachers by level, and children’s work by stage. Not enrolment counts.</p>
+            <p className="mt-1 text-muted">Until then, here is the format it will use: teachers by level, and children’s work by stage. Not enrolment counts. Measured independently and published, including the bad numbers.</p>
           </div>
         </div>
         <ProgressMock />
